@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Repository checks for API Discovery — the APIs.guru OpenAPI directory."""
+"""Repository checks for API Discovery: the APIs.guru OpenAPI directory."""
 import json
 import re
 import sys
