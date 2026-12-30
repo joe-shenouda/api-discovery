@@ -1,0 +1,3855 @@
+{
+  "schema": 1,
+  "snapshot": "2026-12-30",
+  "generatedFrom": {
+    "dataset": "data/apis.json",
+    "datasetSha256": "92ba2f0b8dc3badfebbb57172b409848aca45827a1ed0a40ae272d2f227022da",
+    "insights": "data/spec_insights.json",
+    "insightsSha256": "833a00b16a8a6bbd7a5251c0c8fce4153327510dc3c3893844562b72ff93020e",
+    "snapshot": "data/spec_snapshot.json",
+    "snapshotSha256": "5ca538a3ed835582324b9f5739a9d4613d0aea88f52b7e23db03760ab005ae77"
+  },
+  "criteria": {
+    "collections": "Each collection lists its exact rule. Collections take category matches with a parsed spec insight, rank by operation count descending then name A-Z, and cap at 12 APIs. No manual weighting is applied.",
+    "categoryGuides": "Each category guide is computed from every API in the category plus the parsed spec insights: counts, description share, insight coverage, top declared authentication schemes, median and maximum operation counts, and up to three example APIs chosen by operation count then name. Guides are descriptive statistics, not endorsements."
+  },
+  "summary": {
+    "apis": 2529,
+    "categories": 38,
+    "insightsOk": 2528,
+    "insightsFailed": 1,
+    "failureReasons": {
+      "too_large": 1
+    },
+    "failedSpecs": [
+      {
+        "key": "microsoft.com:graph-beta",
+        "error": "too_large"
+      }
+    ],
+    "collections": 10
+  },
+  "collections": [
+    {
+      "id": "cloud-essentials",
+      "title": "Cloud essentials",
+      "description": "Cloud APIs with the largest documented operation surfaces in the parsed specification snapshot.",
+      "categories": [
+        "Cloud"
+      ],
+      "criteria": "Categories in Cloud; parsed spec insight required; rank by operation count descending, then name A-Z; first 12 kept.",
+      "count": 12,
+      "apiKeys": [
+        "amazonaws.com:ec2",
+        "netboxdemo.com",
+        "linode.com",
+        "azure.com:web-WebApps",
+        "data2crm.com",
+        "clever-cloud.com",
+        "amazonaws.com:iam",
+        "amazonaws.com:sagemaker",
+        "dracoon.team",
+        "azure.com:web-service",
+        "amazonaws.com:rds",
+        "box.com"
+      ],
+      "members": [
+        {
+          "key": "amazonaws.com:ec2",
+          "name": "Amazon Elastic Compute Cloud",
+          "category": "Cloud",
+          "operations": 1182,
+          "paths": 591,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "netboxdemo.com",
+          "name": "NetBox API",
+          "category": "Cloud",
+          "operations": 386,
+          "paths": 148,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "linode.com",
+          "name": "Linode API",
+          "category": "Cloud",
+          "operations": 350,
+          "paths": 226,
+          "auth": [
+            "bearer",
+            "oauth2"
+          ]
+        },
+        {
+          "key": "azure.com:web-WebApps",
+          "name": "WebApps API Client",
+          "category": "Cloud",
+          "operations": 349,
+          "paths": 252,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "data2crm.com",
+          "name": "Data2CRM.API",
+          "category": "Cloud",
+          "operations": 336,
+          "paths": 216,
+          "auth": []
+        },
+        {
+          "key": "clever-cloud.com",
+          "name": "Clever-Cloud API",
+          "category": "Cloud",
+          "operations": 324,
+          "paths": 229,
+          "auth": []
+        },
+        {
+          "key": "amazonaws.com:iam",
+          "name": "AWS Identity and Access Management",
+          "category": "Cloud",
+          "operations": 316,
+          "paths": 158,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "amazonaws.com:sagemaker",
+          "name": "Amazon SageMaker Service",
+          "category": "Cloud",
+          "operations": 302,
+          "paths": 302,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "dracoon.team",
+          "name": "DRACOON API",
+          "category": "Cloud",
+          "operations": 297,
+          "paths": 181,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "azure.com:web-service",
+          "name": "WebSite Management Client",
+          "category": "Cloud",
+          "operations": 295,
+          "paths": 213,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "amazonaws.com:rds",
+          "name": "Amazon Relational Database Service",
+          "category": "Cloud",
+          "operations": 282,
+          "paths": 141,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "box.com",
+          "name": "Box Platform API",
+          "category": "Cloud",
+          "operations": 260,
+          "paths": 161,
+          "auth": [
+            "oauth2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open-data",
+      "title": "Open data explorers",
+      "description": "Open data APIs ranked by parsed operation count.",
+      "categories": [
+        "Open Data"
+      ],
+      "criteria": "Categories in Open Data; parsed spec insight required; rank by operation count descending, then name A-Z; first 12 kept.",
+      "count": 12,
+      "apiKeys": [
+        "monarchinitiative.org",
+        "unicourt.com",
+        "osf.io",
+        "illumidesk.com",
+        "figshare.com",
+        "mcw.edu",
+        "epa.gov:dfr",
+        "fec.gov",
+        "ndhm.gov.in:ndhm-healthid",
+        "thebluealliance.com",
+        "edrv.io",
+        "collegefootballdata.com"
+      ],
+      "members": [
+        {
+          "key": "monarchinitiative.org",
+          "name": "BioLink API",
+          "category": "Open Data",
+          "operations": 168,
+          "paths": 159,
+          "auth": []
+        },
+        {
+          "key": "unicourt.com",
+          "name": "UniCourt Enterprise APIs",
+          "category": "Open Data",
+          "operations": 158,
+          "paths": 155,
+          "auth": [
+            "bearer"
+          ]
+        },
+        {
+          "key": "osf.io",
+          "name": "OSF APIv2 Documentation",
+          "category": "Open Data",
+          "operations": 156,
+          "paths": 116,
+          "auth": []
+        },
+        {
+          "key": "illumidesk.com",
+          "name": "IllumiDesk",
+          "category": "Open Data",
+          "operations": 144,
+          "paths": 71,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "figshare.com",
+          "name": "Figshare API",
+          "category": "Open Data",
+          "operations": 136,
+          "paths": 96,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "mcw.edu",
+          "name": "Rat Genome Database REST API",
+          "category": "Open Data",
+          "operations": 100,
+          "paths": 100,
+          "auth": []
+        },
+        {
+          "key": "epa.gov:dfr",
+          "name": "U.S. EPA Enforcement and Compliance History Online (ECHO) - Detailed Facility Report (DFR)",
+          "category": "Open Data",
+          "operations": 94,
+          "paths": 47,
+          "auth": []
+        },
+        {
+          "key": "fec.gov",
+          "name": "OpenFEC",
+          "category": "Open Data",
+          "operations": 91,
+          "paths": 91,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "ndhm.gov.in:ndhm-healthid",
+          "name": "Health ID Service",
+          "category": "Open Data",
+          "operations": 73,
+          "paths": 69,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "thebluealliance.com",
+          "name": "The Blue Alliance API v3",
+          "category": "Open Data",
+          "operations": 65,
+          "paths": 65,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "edrv.io",
+          "name": "eDRV API",
+          "category": "Open Data",
+          "operations": 57,
+          "paths": 36,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "collegefootballdata.com",
+          "name": "College Football Data API",
+          "category": "Open Data",
+          "operations": 51,
+          "paths": 51,
+          "auth": [
+            "apiKey"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "payments-finance",
+      "title": "Payments and finance",
+      "description": "Financial and payment APIs with the deepest documented operation surfaces.",
+      "categories": [
+        "Financial",
+        "Payment"
+      ],
+      "criteria": "Categories in Financial, Payment; parsed spec insight required; rank by operation count descending, then name A-Z; first 12 kept.",
+      "count": 12,
+      "apiKeys": [
+        "stripe.com",
+        "zuora.com",
+        "bunq.com",
+        "payrun.io",
+        "sinao.app",
+        "xero.com:xero_accounting",
+        "squareup.com",
+        "plaid.com",
+        "rebilly.com",
+        "biapi.pro",
+        "naviplancentral.com:factfinder",
+        "codat.io:accounting"
+      ],
+      "members": [
+        {
+          "key": "stripe.com",
+          "name": "Stripe API",
+          "category": "Financial",
+          "operations": 446,
+          "paths": 299,
+          "auth": [
+            "basic",
+            "bearer"
+          ]
+        },
+        {
+          "key": "zuora.com",
+          "name": "API Reference: Billing",
+          "category": "Financial",
+          "operations": 428,
+          "paths": 315,
+          "auth": []
+        },
+        {
+          "key": "bunq.com",
+          "name": "bunq API",
+          "category": "Financial",
+          "operations": 421,
+          "paths": 250,
+          "auth": []
+        },
+        {
+          "key": "payrun.io",
+          "name": "PayRun.IO",
+          "category": "Financial",
+          "operations": 389,
+          "paths": 252,
+          "auth": []
+        },
+        {
+          "key": "sinao.app",
+          "name": "Sinao API",
+          "category": "Financial",
+          "operations": 272,
+          "paths": 176,
+          "auth": [
+            "basic",
+            "bearer"
+          ]
+        },
+        {
+          "key": "xero.com:xero_accounting",
+          "name": "Xero Accounting API",
+          "category": "Financial",
+          "operations": 224,
+          "paths": 132,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "squareup.com",
+          "name": "Square Connect API",
+          "category": "Payment",
+          "operations": 200,
+          "paths": 159,
+          "auth": [
+            "apiKey",
+            "oauth2"
+          ]
+        },
+        {
+          "key": "plaid.com",
+          "name": "The Plaid API",
+          "category": "Financial",
+          "operations": 198,
+          "paths": 199,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "rebilly.com",
+          "name": "Rebilly REST API",
+          "category": "Payment",
+          "operations": 184,
+          "paths": 105,
+          "auth": [
+            "apiKey",
+            "bearer"
+          ]
+        },
+        {
+          "key": "biapi.pro",
+          "name": "Budgea API Documentation",
+          "category": "Financial",
+          "operations": 167,
+          "paths": 110,
+          "auth": []
+        },
+        {
+          "key": "naviplancentral.com:factfinder",
+          "name": "Advicent.FactFinderService",
+          "category": "Financial",
+          "operations": 151,
+          "paths": 82,
+          "auth": []
+        },
+        {
+          "key": "codat.io:accounting",
+          "name": "Accounting API",
+          "category": "Financial",
+          "operations": 127,
+          "paths": 124,
+          "auth": [
+            "apiKey"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer-tools",
+      "title": "Developer toolchain",
+      "description": "Developer tooling APIs with the most documented operations.",
+      "categories": [
+        "Developer Tools"
+      ],
+      "criteria": "Categories in Developer Tools; parsed spec insight required; rank by operation count descending, then name A-Z; first 12 kept.",
+      "count": 12,
+      "apiKeys": [
+        "microsoft.com:graph",
+        "kubernetes.io",
+        "atlassian.com:jira",
+        "gitlab.com",
+        "appcenter.ms",
+        "gitea.io",
+        "jira.local",
+        "bitbucket.org",
+        "keycloak.local",
+        "apple.com:app-store-connect",
+        "files.com",
+        "asana.com"
+      ],
+      "members": [
+        {
+          "key": "microsoft.com:graph",
+          "name": "OData Service for namespace microsoft.graph",
+          "category": "Developer Tools",
+          "operations": 11422,
+          "paths": 7419,
+          "auth": []
+        },
+        {
+          "key": "kubernetes.io",
+          "name": "Kubernetes",
+          "category": "Developer Tools",
+          "operations": 833,
+          "paths": 423,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "atlassian.com:jira",
+          "name": "The Jira Cloud platform REST API",
+          "category": "Developer Tools",
+          "operations": 487,
+          "paths": 317,
+          "auth": [
+            "basic",
+            "oauth2"
+          ]
+        },
+        {
+          "key": "gitlab.com",
+          "name": "Gitlab",
+          "category": "Developer Tools",
+          "operations": 358,
+          "paths": 251,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "appcenter.ms",
+          "name": "App Center Client",
+          "category": "Developer Tools",
+          "operations": 352,
+          "paths": 266,
+          "auth": [
+            "apiKey",
+            "basic"
+          ]
+        },
+        {
+          "key": "gitea.io",
+          "name": "Gitea API.",
+          "category": "Developer Tools",
+          "operations": 325,
+          "paths": 203,
+          "auth": [
+            "apiKey",
+            "basic"
+          ]
+        },
+        {
+          "key": "jira.local",
+          "name": "JIRA 7.6.1",
+          "category": "Developer Tools",
+          "operations": 324,
+          "paths": 205,
+          "auth": []
+        },
+        {
+          "key": "bitbucket.org",
+          "name": "Bitbucket API",
+          "category": "Developer Tools",
+          "operations": 303,
+          "paths": 178,
+          "auth": [
+            "apiKey",
+            "basic",
+            "oauth2"
+          ]
+        },
+        {
+          "key": "keycloak.local",
+          "name": "Keycloak Admin REST API",
+          "category": "Developer Tools",
+          "operations": 281,
+          "paths": 192,
+          "auth": [
+            "bearer"
+          ]
+        },
+        {
+          "key": "apple.com:app-store-connect",
+          "name": "App Store Connect API",
+          "category": "Developer Tools",
+          "operations": 252,
+          "paths": 175,
+          "auth": [
+            "bearer"
+          ]
+        },
+        {
+          "key": "files.com",
+          "name": "Files.com API",
+          "category": "Developer Tools",
+          "operations": 222,
+          "paths": 134,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "asana.com",
+          "name": "Asana",
+          "category": "Developer Tools",
+          "operations": 167,
+          "paths": 126,
+          "auth": [
+            "bearer",
+            "oauth2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security-identity",
+      "title": "Security and identity",
+      "description": "Security APIs with the most documented operations in the parsed snapshot.",
+      "categories": [
+        "Security"
+      ],
+      "criteria": "Categories in Security; parsed spec insight required; rank by operation count descending, then name A-Z; first 12 kept.",
+      "count": 12,
+      "apiKeys": [
+        "threatjammer.com",
+        "ix-api.net",
+        "n-auth.com",
+        "conjur.local",
+        "credas.co.uk:pi",
+        "cisco.com",
+        "okta.local",
+        "1password.local:connect",
+        "6-dot-authentiqio.appspot.com",
+        "cycat.org",
+        "patrowl.local",
+        "testfire.net:altoroj"
+      ],
+      "members": [
+        {
+          "key": "threatjammer.com",
+          "name": "ThreatJammer.com User API",
+          "category": "Security",
+          "operations": 96,
+          "paths": 81,
+          "auth": [
+            "bearer"
+          ]
+        },
+        {
+          "key": "ix-api.net",
+          "name": "IX-API",
+          "category": "Security",
+          "operations": 78,
+          "paths": 45,
+          "auth": [
+            "bearer"
+          ]
+        },
+        {
+          "key": "n-auth.com",
+          "name": "nextAuth API",
+          "category": "Security",
+          "operations": 55,
+          "paths": 34,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "conjur.local",
+          "name": "Conjur",
+          "category": "Security",
+          "operations": 41,
+          "paths": 36,
+          "auth": [
+            "apiKey",
+            "basic",
+            "http"
+          ]
+        },
+        {
+          "key": "credas.co.uk:pi",
+          "name": "Credas API",
+          "category": "Security",
+          "operations": 37,
+          "paths": 36,
+          "auth": []
+        },
+        {
+          "key": "cisco.com",
+          "name": "Cisco PSIRT openVuln API",
+          "category": "Security",
+          "operations": 19,
+          "paths": 19,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "okta.local",
+          "name": "Users (Okta API)",
+          "category": "Security",
+          "operations": 19,
+          "paths": 17,
+          "auth": []
+        },
+        {
+          "key": "1password.local:connect",
+          "name": "1Password Connect",
+          "category": "Security",
+          "operations": 15,
+          "paths": 11,
+          "auth": [
+            "bearer"
+          ]
+        },
+        {
+          "key": "6-dot-authentiqio.appspot.com",
+          "name": "Authentiq API",
+          "category": "Security",
+          "operations": 14,
+          "paths": 5,
+          "auth": []
+        },
+        {
+          "key": "cycat.org",
+          "name": "CyCAT.org API",
+          "category": "Security",
+          "operations": 14,
+          "paths": 14,
+          "auth": []
+        },
+        {
+          "key": "patrowl.local",
+          "name": "Swagger API-REST for Patrowl Engines",
+          "category": "Security",
+          "operations": 14,
+          "paths": 14,
+          "auth": []
+        },
+        {
+          "key": "testfire.net:altoroj",
+          "name": "AltoroJ REST API",
+          "category": "Security",
+          "operations": 12,
+          "paths": 10,
+          "auth": []
+        }
+      ]
+    },
+    {
+      "id": "analytics-reporting",
+      "title": "Analytics and reporting",
+      "description": "Analytics APIs ranked by parsed operation count.",
+      "categories": [
+        "Analytics"
+      ],
+      "criteria": "Categories in Analytics; parsed spec insight required; rank by operation count descending, then name A-Z; first 12 kept.",
+      "count": 12,
+      "apiKeys": [
+        "googleapis.com:compute",
+        "googleapis.com:dfareporting",
+        "googleapis.com:content",
+        "googleapis.com:displayvideo",
+        "presalytics.io:ooxml",
+        "googleapis.com:admin",
+        "googleapis.com:apigee",
+        "googleapis.com:androidpublisher",
+        "googleapis.com:analytics",
+        "googleapis.com:shoppingcontent",
+        "googleapis.com:gmail",
+        "googleapis.com:androidenterprise"
+      ],
+      "members": [
+        {
+          "key": "googleapis.com:compute",
+          "name": "Compute Engine API",
+          "category": "Analytics",
+          "operations": 694,
+          "paths": 487,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "googleapis.com:dfareporting",
+          "name": "Campaign Manager 360 API",
+          "category": "Analytics",
+          "operations": 205,
+          "paths": 118,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "googleapis.com:content",
+          "name": "Content API for Shopping",
+          "category": "Analytics",
+          "operations": 175,
+          "paths": 136,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "googleapis.com:displayvideo",
+          "name": "Display & Video 360 API",
+          "category": "Analytics",
+          "operations": 151,
+          "paths": 106,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "presalytics.io:ooxml",
+          "name": "OOXML Automation",
+          "category": "Analytics",
+          "operations": 148,
+          "paths": 135,
+          "auth": []
+        },
+        {
+          "key": "googleapis.com:admin",
+          "name": "Admin SDK API",
+          "category": "Analytics",
+          "operations": 122,
+          "paths": 64,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "googleapis.com:apigee",
+          "name": "Apigee API",
+          "category": "Analytics",
+          "operations": 109,
+          "paths": 74,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "googleapis.com:androidpublisher",
+          "name": "Google Play Android Developer API",
+          "category": "Analytics",
+          "operations": 94,
+          "paths": 61,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "googleapis.com:analytics",
+          "name": "Google Analytics API",
+          "category": "Analytics",
+          "operations": 88,
+          "paths": 43,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "googleapis.com:shoppingcontent",
+          "name": "Content API for Shopping",
+          "category": "Analytics",
+          "operations": 86,
+          "paths": 73,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "googleapis.com:gmail",
+          "name": "Gmail API",
+          "category": "Analytics",
+          "operations": 79,
+          "paths": 49,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "googleapis.com:androidenterprise",
+          "name": "Google Play EMM API",
+          "category": "Analytics",
+          "operations": 76,
+          "paths": 51,
+          "auth": [
+            "oauth2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commerce-platforms",
+      "title": "Commerce platforms",
+      "description": "Ecommerce APIs with the deepest documented operation surfaces.",
+      "categories": [
+        "Ecommerce"
+      ],
+      "criteria": "Categories in Ecommerce; parsed spec insight required; rank by operation count descending, then name A-Z; first 12 kept.",
+      "count": 12,
+      "apiKeys": [
+        "magento.com",
+        "docusign.net",
+        "agco-ats.com",
+        "beezup.com",
+        "reverb.com",
+        "vtex.local:Catalog-API",
+        "api2cart.com",
+        "jumpseller.com",
+        "velopayments.com",
+        "just-eat.co.uk",
+        "billbee.io",
+        "apigee.net:marketcheck-cars"
+      ],
+      "members": [
+        {
+          "key": "magento.com",
+          "name": "Magento B2B",
+          "category": "Ecommerce",
+          "operations": 455,
+          "paths": 363,
+          "auth": []
+        },
+        {
+          "key": "docusign.net",
+          "name": "DocuSign REST API",
+          "category": "Ecommerce",
+          "operations": 393,
+          "paths": 204,
+          "auth": []
+        },
+        {
+          "key": "agco-ats.com",
+          "name": "AGCO API",
+          "category": "Ecommerce",
+          "operations": 277,
+          "paths": 160,
+          "auth": []
+        },
+        {
+          "key": "beezup.com",
+          "name": "BeezUP Merchant API",
+          "category": "Ecommerce",
+          "operations": 226,
+          "paths": 195,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "reverb.com",
+          "name": "reverb",
+          "category": "Ecommerce",
+          "operations": 163,
+          "paths": 126,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "vtex.local:Catalog-API",
+          "name": "Catalog API",
+          "category": "Ecommerce",
+          "operations": 162,
+          "paths": 117,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "api2cart.com",
+          "name": "Swagger API2Cart",
+          "category": "Ecommerce",
+          "operations": 146,
+          "paths": 146,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "jumpseller.com",
+          "name": "Jumpseller API",
+          "category": "Ecommerce",
+          "operations": 142,
+          "paths": 82,
+          "auth": []
+        },
+        {
+          "key": "velopayments.com",
+          "name": "Velo Payments APIs",
+          "category": "Ecommerce",
+          "operations": 100,
+          "paths": 87,
+          "auth": [
+            "basic",
+            "oauth2"
+          ]
+        },
+        {
+          "key": "just-eat.co.uk",
+          "name": "Just Eat UK",
+          "category": "Ecommerce",
+          "operations": 98,
+          "paths": 85,
+          "auth": [
+            "apiKey",
+            "basic",
+            "bearer",
+            "openIdConnect"
+          ]
+        },
+        {
+          "key": "billbee.io",
+          "name": "Billbee API",
+          "category": "Ecommerce",
+          "operations": 76,
+          "paths": 55,
+          "auth": [
+            "apiKey",
+            "basic"
+          ]
+        },
+        {
+          "key": "apigee.net:marketcheck-cars",
+          "name": "Marketcheck APIs",
+          "category": "Ecommerce",
+          "operations": 71,
+          "paths": 71,
+          "auth": [
+            "basic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "messaging-email",
+      "title": "Messaging and email",
+      "description": "Messaging and email APIs with the most documented operations.",
+      "categories": [
+        "Messaging",
+        "Email"
+      ],
+      "criteria": "Categories in Messaging, Email; parsed spec insight required; rank by operation count descending, then name A-Z; first 12 kept.",
+      "count": 12,
+      "apiKeys": [
+        "sendgrid.com",
+        "clicksend.com",
+        "circuitsandbox.net",
+        "signl4.com",
+        "mandrillapp.com",
+        "telegram.org",
+        "apache.org",
+        "apache.org:airflow",
+        "whatsapp.local",
+        "zoomconnect.com",
+        "postmarkapp.com:server",
+        "mailscript.com"
+      ],
+      "members": [
+        {
+          "key": "sendgrid.com",
+          "name": "Email Activity (beta)",
+          "category": "Email",
+          "operations": 334,
+          "paths": 201,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "clicksend.com",
+          "name": "ClickSend REST API v3",
+          "category": "Email",
+          "operations": 205,
+          "paths": 150,
+          "auth": [
+            "basic"
+          ]
+        },
+        {
+          "key": "circuitsandbox.net",
+          "name": "REST API Version 2",
+          "category": "Messaging",
+          "operations": 123,
+          "paths": 100,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "signl4.com",
+          "name": "SIGNL4 API",
+          "category": "Messaging",
+          "operations": 101,
+          "paths": 84,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "mandrillapp.com",
+          "name": "Mandrill",
+          "category": "Email",
+          "operations": 90,
+          "paths": 90,
+          "auth": []
+        },
+        {
+          "key": "telegram.org",
+          "name": "Telegram Bot API",
+          "category": "Messaging",
+          "operations": 74,
+          "paths": 74,
+          "auth": []
+        },
+        {
+          "key": "apache.org",
+          "name": "Airflow API (Stable)",
+          "category": "Messaging",
+          "operations": 73,
+          "paths": 50,
+          "auth": [
+            "basic",
+            "http",
+            "openIdConnect"
+          ]
+        },
+        {
+          "key": "apache.org:airflow",
+          "name": "Airflow API (Stable)",
+          "category": "Messaging",
+          "operations": 73,
+          "paths": 50,
+          "auth": [
+            "basic",
+            "http",
+            "openIdConnect"
+          ]
+        },
+        {
+          "key": "whatsapp.local",
+          "name": "WhatsApp Business API",
+          "category": "Messaging",
+          "operations": 55,
+          "paths": 36,
+          "auth": [
+            "basic",
+            "bearer"
+          ]
+        },
+        {
+          "key": "zoomconnect.com",
+          "name": "www.zoomconnect.com",
+          "category": "Messaging",
+          "operations": 54,
+          "paths": 35,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "postmarkapp.com:server",
+          "name": "Postmark API",
+          "category": "Email",
+          "operations": 43,
+          "paths": 38,
+          "auth": []
+        },
+        {
+          "key": "mailscript.com",
+          "name": "Mailscript",
+          "category": "Email",
+          "operations": 38,
+          "paths": 23,
+          "auth": [
+            "bearer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maps-travel-transport",
+      "title": "Maps, travel and transport",
+      "description": "Location, travel and transport APIs ranked by parsed operation count.",
+      "categories": [
+        "Location",
+        "Travel",
+        "Transport"
+      ],
+      "criteria": "Categories in Location, Travel, Transport; parsed spec insight required; rank by operation count descending, then name A-Z; first 12 kept.",
+      "count": 12,
+      "apiKeys": [
+        "here.com:tracking",
+        "shipengine.com",
+        "tfl.gov.uk",
+        "traccar.org",
+        "uebermaps.com",
+        "weatherbit.io",
+        "waterlinked.com",
+        "openaq.local",
+        "enode.io",
+        "viator.com",
+        "staging-ecotaco.com",
+        "ideal-postcodes.co.uk"
+      ],
+      "members": [
+        {
+          "key": "here.com:tracking",
+          "name": "HERE Tracking",
+          "category": "Location",
+          "operations": 216,
+          "paths": 159,
+          "auth": [
+            "bearer",
+            "http"
+          ]
+        },
+        {
+          "key": "shipengine.com",
+          "name": "ShipEngine API",
+          "category": "Transport",
+          "operations": 84,
+          "paths": 62,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "tfl.gov.uk",
+          "name": "Transport for London Unified API",
+          "category": "Transport",
+          "operations": 84,
+          "paths": 84,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "traccar.org",
+          "name": "Traccar",
+          "category": "Location",
+          "operations": 61,
+          "paths": 36,
+          "auth": [
+            "basic"
+          ]
+        },
+        {
+          "key": "uebermaps.com",
+          "name": "uebermaps API endpoints",
+          "category": "Location",
+          "operations": 56,
+          "paths": 36,
+          "auth": []
+        },
+        {
+          "key": "weatherbit.io",
+          "name": "Weatherbit - Interactive Swagger UI Documentation",
+          "category": "Location",
+          "operations": 47,
+          "paths": 47,
+          "auth": []
+        },
+        {
+          "key": "waterlinked.com",
+          "name": "The Water Linked Underwater GPS API",
+          "category": "Location",
+          "operations": 38,
+          "paths": 27,
+          "auth": []
+        },
+        {
+          "key": "openaq.local",
+          "name": "OpenAQ",
+          "category": "Location",
+          "operations": 36,
+          "paths": 36,
+          "auth": []
+        },
+        {
+          "key": "enode.io",
+          "name": "Enode API",
+          "category": "Location",
+          "operations": 28,
+          "paths": 24,
+          "auth": [
+            "oauth2"
+          ]
+        },
+        {
+          "key": "viator.com",
+          "name": "Viator API Documentation & Specification, Merchant Partners",
+          "category": "Location",
+          "operations": 28,
+          "paths": 28,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "staging-ecotaco.com",
+          "name": "api.ecota.co v2",
+          "category": "Location",
+          "operations": 27,
+          "paths": 23,
+          "auth": []
+        },
+        {
+          "key": "ideal-postcodes.co.uk",
+          "name": "API Reference - Ideal Postcodes",
+          "category": "Location",
+          "operations": 26,
+          "paths": 20,
+          "auth": []
+        }
+      ]
+    },
+    {
+      "id": "machine-learning",
+      "title": "Machine learning",
+      "description": "Machine learning APIs in the snapshot ranked by parsed operation count.",
+      "categories": [
+        "Machine Learning"
+      ],
+      "criteria": "Categories in Machine Learning; parsed spec insight required; rank by operation count descending, then name A-Z; first 12 kept.",
+      "count": 10,
+      "apiKeys": [
+        "openai.com",
+        "elevenlabs.io",
+        "datumbox.com",
+        "pandorabots.com",
+        "seldon.local:core",
+        "seldon.local:wrapper",
+        "aiception.com",
+        "seldon.local:engine",
+        "wolframalpha.com",
+        "openindex.ai"
+      ],
+      "members": [
+        {
+          "key": "openai.com",
+          "name": "OpenAI API",
+          "category": "Machine Learning",
+          "operations": 28,
+          "paths": 24,
+          "auth": []
+        },
+        {
+          "key": "elevenlabs.io",
+          "name": "ElevenLabs API Documentation",
+          "category": "Machine Learning",
+          "operations": 19,
+          "paths": 18,
+          "auth": []
+        },
+        {
+          "key": "datumbox.com",
+          "name": "api.datumbox.com",
+          "category": "Machine Learning",
+          "operations": 14,
+          "paths": 14,
+          "auth": []
+        },
+        {
+          "key": "pandorabots.com",
+          "name": "Pandorabots AIaaS",
+          "category": "Machine Learning",
+          "operations": 13,
+          "paths": 7,
+          "auth": [
+            "apiKey"
+          ]
+        },
+        {
+          "key": "seldon.local:core",
+          "name": "Seldon External API",
+          "category": "Machine Learning",
+          "operations": 12,
+          "paths": 6,
+          "auth": []
+        },
+        {
+          "key": "seldon.local:wrapper",
+          "name": "Seldon External API",
+          "category": "Machine Learning",
+          "operations": 12,
+          "paths": 6,
+          "auth": []
+        },
+        {
+          "key": "aiception.com",
+          "name": "AIception Interactive",
+          "category": "Machine Learning",
+          "operations": 10,
+          "paths": 10,
+          "auth": [
+            "basic"
+          ]
+        },
+        {
+          "key": "seldon.local:engine",
+          "name": "Seldon External API",
+          "category": "Machine Learning",
+          "operations": 2,
+          "paths": 2,
+          "auth": [
+            "bearer"
+          ]
+        },
+        {
+          "key": "wolframalpha.com",
+          "name": "Wolfram",
+          "category": "Machine Learning",
+          "operations": 2,
+          "paths": 2,
+          "auth": []
+        },
+        {
+          "key": "openindex.ai",
+          "name": "OpenIndex Retrieval Plugin API",
+          "category": "Machine Learning",
+          "operations": 1,
+          "paths": 1,
+          "auth": [
+            "bearer"
+          ]
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "Cloud",
+      "apiCount": 950,
+      "describedCount": 820,
+      "describedSharePct": 86.3,
+      "insightsOk": 950,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "oauth2",
+          "count": 635,
+          "sharePct": 66.8
+        },
+        {
+          "type": "apiKey",
+          "count": 296,
+          "sharePct": 31.2
+        },
+        {
+          "type": "basic",
+          "count": 3,
+          "sharePct": 0.3
+        },
+        {
+          "type": "bearer",
+          "count": 3,
+          "sharePct": 0.3
+        }
+      ],
+      "noAuthDeclared": 18,
+      "medianOperations": 8.0,
+      "maxOperations": 1182,
+      "totalOperations": 24127,
+      "collectionIds": [
+        "cloud-essentials"
+      ],
+      "examples": [
+        {
+          "key": "amazonaws.com:ec2",
+          "name": "Amazon Elastic Compute Cloud",
+          "version": "2016-11-15",
+          "operations": 1182,
+          "paths": 591,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/amazonaws.com/ec2/2016-11-15/openapi.json"
+        },
+        {
+          "key": "netboxdemo.com",
+          "name": "NetBox API",
+          "version": "2.8",
+          "operations": 386,
+          "paths": 148,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/netboxdemo.com/2.8/openapi.json"
+        },
+        {
+          "key": "linode.com",
+          "name": "Linode API",
+          "version": "4.145.0",
+          "operations": 350,
+          "paths": 226,
+          "auth": [
+            "bearer",
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.1",
+          "url": "https://api.apis.guru/v2/specs/linode.com/4.145.0/openapi.json"
+        }
+      ],
+      "guide": "Cloud contains 950 APIs: 820 (86.3%) have a directory description and 950 have parsed spec insights. The most frequent declared authentication schemes are oauth2 (635 APIs), apiKey (296 APIs), basic (3 APIs); 18 APIs declare none. Among parsed specs the median operation count is 8 and the maximum is 1,182. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Open Data",
+      "apiCount": 292,
+      "describedCount": 282,
+      "describedSharePct": 96.6,
+      "insightsOk": 292,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 208,
+          "sharePct": 71.2
+        },
+        {
+          "type": "oauth2",
+          "count": 7,
+          "sharePct": 2.4
+        },
+        {
+          "type": "basic",
+          "count": 3,
+          "sharePct": 1.0
+        },
+        {
+          "type": "bearer",
+          "count": 2,
+          "sharePct": 0.7
+        }
+      ],
+      "noAuthDeclared": 79,
+      "medianOperations": 2.0,
+      "maxOperations": 168,
+      "totalOperations": 3044,
+      "collectionIds": [
+        "open-data"
+      ],
+      "examples": [
+        {
+          "key": "monarchinitiative.org",
+          "name": "BioLink API",
+          "version": "1.1.14",
+          "operations": 168,
+          "paths": 159,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/monarchinitiative.org/1.1.14/openapi.json"
+        },
+        {
+          "key": "unicourt.com",
+          "name": "UniCourt Enterprise APIs",
+          "version": "1.0.0",
+          "operations": 158,
+          "paths": 155,
+          "auth": [
+            "bearer"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/unicourt.com/1.0.0/openapi.json"
+        },
+        {
+          "key": "osf.io",
+          "name": "OSF APIv2 Documentation",
+          "version": "2.0",
+          "operations": 156,
+          "paths": 116,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/osf.io/2.0/openapi.json"
+        }
+      ],
+      "guide": "Open Data contains 292 APIs: 282 (96.6%) have a directory description and 292 have parsed spec insights. The most frequent declared authentication schemes are apiKey (208 APIs), oauth2 (7 APIs), basic (3 APIs); 79 APIs declare none. Among parsed specs the median operation count is 2 and the maximum is 168. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Analytics",
+      "apiCount": 284,
+      "describedCount": 244,
+      "describedSharePct": 85.9,
+      "insightsOk": 284,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "oauth2",
+          "count": 241,
+          "sharePct": 84.9
+        },
+        {
+          "type": "apiKey",
+          "count": 2,
+          "sharePct": 0.7
+        },
+        {
+          "type": "bearer",
+          "count": 1,
+          "sharePct": 0.4
+        }
+      ],
+      "noAuthDeclared": 40,
+      "medianOperations": 11.0,
+      "maxOperations": 694,
+      "totalOperations": 6113,
+      "collectionIds": [
+        "analytics-reporting"
+      ],
+      "examples": [
+        {
+          "key": "googleapis.com:compute",
+          "name": "Compute Engine API",
+          "version": "v1",
+          "operations": 694,
+          "paths": 487,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/googleapis.com/compute/v1/openapi.json"
+        },
+        {
+          "key": "googleapis.com:dfareporting",
+          "name": "Campaign Manager 360 API",
+          "version": "v3.4",
+          "operations": 205,
+          "paths": 118,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/googleapis.com/dfareporting/v3.4/openapi.json"
+        },
+        {
+          "key": "googleapis.com:content",
+          "name": "Content API for Shopping",
+          "version": "v2.1",
+          "operations": 175,
+          "paths": 136,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/googleapis.com/content/v2.1/openapi.json"
+        }
+      ],
+      "guide": "Analytics contains 284 APIs: 244 (85.9%) have a directory description and 284 have parsed spec insights. The most frequent declared authentication schemes are oauth2 (241 APIs), apiKey (2 APIs), bearer (1 APIs); 40 APIs declare none. Among parsed specs the median operation count is 11 and the maximum is 694. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Developer Tools",
+      "apiCount": 150,
+      "describedCount": 131,
+      "describedSharePct": 87.3,
+      "insightsOk": 149,
+      "insightsFailed": 1,
+      "insightsCoveragePct": 99.3,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 67,
+          "sharePct": 45.0
+        },
+        {
+          "type": "basic",
+          "count": 16,
+          "sharePct": 10.7
+        },
+        {
+          "type": "bearer",
+          "count": 9,
+          "sharePct": 6.0
+        },
+        {
+          "type": "oauth2",
+          "count": 8,
+          "sharePct": 5.4
+        }
+      ],
+      "noAuthDeclared": 58,
+      "medianOperations": 9,
+      "maxOperations": 11422,
+      "totalOperations": 18880,
+      "collectionIds": [
+        "developer-tools"
+      ],
+      "examples": [
+        {
+          "key": "microsoft.com:graph",
+          "name": "OData Service for namespace microsoft.graph",
+          "version": "1.0.1",
+          "operations": 11422,
+          "paths": 7419,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.1",
+          "url": "https://api.apis.guru/v2/specs/microsoft.com/graph/1.0.1/openapi.json"
+        },
+        {
+          "key": "kubernetes.io",
+          "name": "Kubernetes",
+          "version": "unversioned",
+          "operations": 833,
+          "paths": 423,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/kubernetes.io/unversioned/swagger.json"
+        },
+        {
+          "key": "atlassian.com:jira",
+          "name": "The Jira Cloud platform REST API",
+          "version": "1001.0.0-SNAPSHOT",
+          "operations": 487,
+          "paths": 317,
+          "auth": [
+            "basic",
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.1",
+          "url": "https://api.apis.guru/v2/specs/atlassian.com/jira/1001.0.0-SNAPSHOT/openapi.json"
+        }
+      ],
+      "guide": "Developer Tools contains 150 APIs: 131 (87.3%) have a directory description and 149 have parsed spec insights. 1 spec could not be summarized (too_large). The most frequent declared authentication schemes are apiKey (67 APIs), basic (16 APIs), bearer (9 APIs); 58 APIs declare none. Among parsed specs the median operation count is 9 and the maximum is 11,422. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Ecommerce",
+      "apiCount": 114,
+      "describedCount": 100,
+      "describedSharePct": 87.7,
+      "insightsOk": 114,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 54,
+          "sharePct": 47.4
+        },
+        {
+          "type": "oauth2",
+          "count": 30,
+          "sharePct": 26.3
+        },
+        {
+          "type": "basic",
+          "count": 16,
+          "sharePct": 14.0
+        },
+        {
+          "type": "bearer",
+          "count": 2,
+          "sharePct": 1.8
+        },
+        {
+          "type": "openIdConnect",
+          "count": 1,
+          "sharePct": 0.9
+        }
+      ],
+      "noAuthDeclared": 27,
+      "medianOperations": 12.0,
+      "maxOperations": 455,
+      "totalOperations": 3739,
+      "collectionIds": [
+        "commerce-platforms"
+      ],
+      "examples": [
+        {
+          "key": "magento.com",
+          "name": "Magento B2B",
+          "version": "2.2.10",
+          "operations": 455,
+          "paths": 363,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/magento.com/2.2.10/openapi.json"
+        },
+        {
+          "key": "docusign.net",
+          "name": "DocuSign REST API",
+          "version": "v2.1",
+          "operations": 393,
+          "paths": 204,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/docusign.net/v2.1/openapi.json"
+        },
+        {
+          "key": "agco-ats.com",
+          "name": "AGCO API",
+          "version": "v1",
+          "operations": 277,
+          "paths": 160,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/agco-ats.com/v1/openapi.json"
+        }
+      ],
+      "guide": "Ecommerce contains 114 APIs: 100 (87.7%) have a directory description and 114 have parsed spec insights. The most frequent declared authentication schemes are apiKey (54 APIs), oauth2 (30 APIs), basic (16 APIs); 27 APIs declare none. Among parsed specs the median operation count is 12 and the maximum is 455. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Financial",
+      "apiCount": 87,
+      "describedCount": 76,
+      "describedSharePct": 87.4,
+      "insightsOk": 87,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 24,
+          "sharePct": 27.6
+        },
+        {
+          "type": "oauth2",
+          "count": 14,
+          "sharePct": 16.1
+        },
+        {
+          "type": "bearer",
+          "count": 7,
+          "sharePct": 8.0
+        },
+        {
+          "type": "basic",
+          "count": 3,
+          "sharePct": 3.4
+        }
+      ],
+      "noAuthDeclared": 44,
+      "medianOperations": 15,
+      "maxOperations": 446,
+      "totalOperations": 4546,
+      "collectionIds": [
+        "payments-finance"
+      ],
+      "examples": [
+        {
+          "key": "stripe.com",
+          "name": "Stripe API",
+          "version": "2022-11-15",
+          "operations": 446,
+          "paths": 299,
+          "auth": [
+            "basic",
+            "bearer"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/stripe.com/2022-11-15/openapi.json"
+        },
+        {
+          "key": "zuora.com",
+          "name": "API Reference: Billing",
+          "version": "2021-08-20",
+          "operations": 428,
+          "paths": 315,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/zuora.com/2021-08-20/openapi.json"
+        },
+        {
+          "key": "bunq.com",
+          "name": "bunq API",
+          "version": "1.0",
+          "operations": 421,
+          "paths": 250,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/bunq.com/1.0/openapi.json"
+        }
+      ],
+      "guide": "Financial contains 87 APIs: 76 (87.4%) have a directory description and 87 have parsed spec insights. The most frequent declared authentication schemes are apiKey (24 APIs), oauth2 (14 APIs), bearer (7 APIs); 44 APIs declare none. Among parsed specs the median operation count is 15 and the maximum is 446. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Entertainment",
+      "apiCount": 66,
+      "describedCount": 46,
+      "describedSharePct": 69.7,
+      "insightsOk": 66,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 46,
+          "sharePct": 69.7
+        },
+        {
+          "type": "oauth2",
+          "count": 7,
+          "sharePct": 10.6
+        },
+        {
+          "type": "bearer",
+          "count": 3,
+          "sharePct": 4.5
+        }
+      ],
+      "noAuthDeclared": 14,
+      "medianOperations": 9.0,
+      "maxOperations": 326,
+      "totalOperations": 1350,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "vimeo.com",
+          "name": "Vimeo",
+          "version": "3.4",
+          "operations": 326,
+          "paths": 179,
+          "auth": [
+            "bearer",
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.2",
+          "url": "https://api.apis.guru/v2/specs/vimeo.com/3.4/openapi.json"
+        },
+        {
+          "key": "britbox.co.uk",
+          "name": "Rocket Services",
+          "version": "3.730.300-ref-1-39-0",
+          "operations": 121,
+          "paths": 100,
+          "auth": [
+            "apiKey",
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/britbox.co.uk/3.730.300-ref-1-39-0/openapi.json"
+        },
+        {
+          "key": "sportsdata.io:nfl-v3-stats",
+          "name": "NFL v3 Stats",
+          "version": "1.0",
+          "operations": 76,
+          "paths": 76,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/sportsdata.io/nfl-v3-stats/1.0/openapi.json"
+        }
+      ],
+      "guide": "Entertainment contains 66 APIs: 46 (69.7%) have a directory description and 66 have parsed spec insights. The most frequent declared authentication schemes are apiKey (46 APIs), oauth2 (7 APIs), bearer (3 APIs); 14 APIs declare none. Among parsed specs the median operation count is 9 and the maximum is 326. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Media",
+      "apiCount": 65,
+      "describedCount": 58,
+      "describedSharePct": 89.2,
+      "insightsOk": 65,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 34,
+          "sharePct": 52.3
+        },
+        {
+          "type": "oauth2",
+          "count": 10,
+          "sharePct": 15.4
+        },
+        {
+          "type": "basic",
+          "count": 3,
+          "sharePct": 4.6
+        },
+        {
+          "type": "bearer",
+          "count": 2,
+          "sharePct": 3.1
+        }
+      ],
+      "noAuthDeclared": 21,
+      "medianOperations": 13,
+      "maxOperations": 408,
+      "totalOperations": 2506,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "jellyfin.local",
+          "name": "Jellyfin API",
+          "version": "v1",
+          "operations": 408,
+          "paths": 340,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.1",
+          "url": "https://api.apis.guru/v2/specs/jellyfin.local/v1/openapi.json"
+        },
+        {
+          "key": "evetech.net",
+          "name": "EVE Swagger Interface",
+          "version": "0.8.6",
+          "operations": 206,
+          "paths": 191,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/evetech.net/0.8.6/swagger.json"
+        },
+        {
+          "key": "trakt.tv",
+          "name": "Trakt API",
+          "version": "1.0.0",
+          "operations": 183,
+          "paths": 170,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/trakt.tv/1.0.0/openapi.json"
+        }
+      ],
+      "guide": "Media contains 65 APIs: 58 (89.2%) have a directory description and 65 have parsed spec insights. The most frequent declared authentication schemes are apiKey (34 APIs), oauth2 (10 APIs), basic (3 APIs); 21 APIs declare none. Among parsed specs the median operation count is 13 and the maximum is 408. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Telecom",
+      "apiCount": 59,
+      "describedCount": 59,
+      "describedSharePct": 100.0,
+      "insightsOk": 59,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "basic",
+          "count": 47,
+          "sharePct": 79.7
+        },
+        {
+          "type": "apiKey",
+          "count": 5,
+          "sharePct": 8.5
+        },
+        {
+          "type": "oauth2",
+          "count": 2,
+          "sharePct": 3.4
+        },
+        {
+          "type": "bearer",
+          "count": 1,
+          "sharePct": 1.7
+        },
+        {
+          "type": "openIdConnect",
+          "count": 1,
+          "sharePct": 1.7
+        }
+      ],
+      "noAuthDeclared": 6,
+      "medianOperations": 17,
+      "maxOperations": 373,
+      "totalOperations": 2412,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "zoom.us",
+          "name": "Zoom API",
+          "version": "2.0.0",
+          "operations": 373,
+          "paths": 265,
+          "auth": [
+            "apiKey",
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/zoom.us/2.0.0/openapi.json"
+        },
+        {
+          "key": "telnyx.com",
+          "name": "Telnyx API",
+          "version": "2.0.0",
+          "operations": 361,
+          "paths": 251,
+          "auth": [
+            "bearer"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/telnyx.com/2.0.0/openapi.json"
+        },
+        {
+          "key": "twilio.com:api",
+          "name": "Twilio - Api",
+          "version": "1.42.0",
+          "operations": 199,
+          "paths": 121,
+          "auth": [
+            "basic"
+          ],
+          "specVersion": "OpenAPI 3.0.1",
+          "url": "https://api.apis.guru/v2/specs/twilio.com/api/1.42.0/openapi.json"
+        }
+      ],
+      "guide": "Telecom contains 59 APIs: 59 (100.0%) have a directory description and 59 have parsed spec insights. The most frequent declared authentication schemes are basic (47 APIs), apiKey (5 APIs), oauth2 (2 APIs); 6 APIs declare none. Among parsed specs the median operation count is 17 and the maximum is 373. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Text",
+      "apiCount": 54,
+      "describedCount": 49,
+      "describedSharePct": 90.7,
+      "insightsOk": 54,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 30,
+          "sharePct": 55.6
+        },
+        {
+          "type": "bearer",
+          "count": 4,
+          "sharePct": 7.4
+        },
+        {
+          "type": "basic",
+          "count": 3,
+          "sharePct": 5.6
+        },
+        {
+          "type": "oauth2",
+          "count": 2,
+          "sharePct": 3.7
+        }
+      ],
+      "noAuthDeclared": 17,
+      "medianOperations": 6.0,
+      "maxOperations": 222,
+      "totalOperations": 898,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "motaword.com",
+          "name": "MotaWord API",
+          "version": "1.0",
+          "operations": 222,
+          "paths": 177,
+          "auth": [
+            "basic",
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/motaword.com/1.0/openapi.json"
+        },
+        {
+          "key": "contract-p.fit",
+          "name": "Contract.fit API",
+          "version": "1.0",
+          "operations": 135,
+          "paths": 90,
+          "auth": [
+            "apiKey",
+            "basic"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/contract-p.fit/1.0/openapi.json"
+        },
+        {
+          "key": "namsor.com",
+          "name": "NamSor API v2",
+          "version": "2.0.24",
+          "operations": 84,
+          "paths": 84,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.1",
+          "url": "https://api.apis.guru/v2/specs/namsor.com/2.0.24/openapi.json"
+        }
+      ],
+      "guide": "Text contains 54 APIs: 49 (90.7%) have a directory description and 54 have parsed spec insights. The most frequent declared authentication schemes are apiKey (30 APIs), bearer (4 APIs), basic (3 APIs); 17 APIs declare none. Among parsed specs the median operation count is 6 and the maximum is 222. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Location",
+      "apiCount": 47,
+      "describedCount": 44,
+      "describedSharePct": 93.6,
+      "insightsOk": 47,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 12,
+          "sharePct": 25.5
+        },
+        {
+          "type": "oauth2",
+          "count": 3,
+          "sharePct": 6.4
+        },
+        {
+          "type": "bearer",
+          "count": 2,
+          "sharePct": 4.3
+        },
+        {
+          "type": "basic",
+          "count": 1,
+          "sharePct": 2.1
+        },
+        {
+          "type": "http",
+          "count": 1,
+          "sharePct": 2.1
+        }
+      ],
+      "noAuthDeclared": 30,
+      "medianOperations": 5,
+      "maxOperations": 216,
+      "totalOperations": 753,
+      "collectionIds": [
+        "maps-travel-transport"
+      ],
+      "examples": [
+        {
+          "key": "here.com:tracking",
+          "name": "HERE Tracking",
+          "version": "2.1.191",
+          "operations": 216,
+          "paths": 159,
+          "auth": [
+            "bearer",
+            "http"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/here.com/tracking/2.1.191/openapi.json"
+        },
+        {
+          "key": "traccar.org",
+          "name": "Traccar",
+          "version": "5.6",
+          "operations": 61,
+          "paths": 36,
+          "auth": [
+            "basic"
+          ],
+          "specVersion": "OpenAPI 3.0.1",
+          "url": "https://api.apis.guru/v2/specs/traccar.org/5.6/openapi.json"
+        },
+        {
+          "key": "uebermaps.com",
+          "name": "uebermaps API endpoints",
+          "version": "2.0",
+          "operations": 56,
+          "paths": 36,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/uebermaps.com/2.0/swagger.json"
+        }
+      ],
+      "guide": "Location contains 47 APIs: 44 (93.6%) have a directory description and 47 have parsed spec insights. The most frequent declared authentication schemes are apiKey (12 APIs), oauth2 (3 APIs), bearer (2 APIs); 30 APIs declare none. Among parsed specs the median operation count is 5 and the maximum is 216. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Messaging",
+      "apiCount": 40,
+      "describedCount": 39,
+      "describedSharePct": 97.5,
+      "insightsOk": 40,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "basic",
+          "count": 13,
+          "sharePct": 32.5
+        },
+        {
+          "type": "bearer",
+          "count": 11,
+          "sharePct": 27.5
+        },
+        {
+          "type": "apiKey",
+          "count": 7,
+          "sharePct": 17.5
+        },
+        {
+          "type": "oauth2",
+          "count": 3,
+          "sharePct": 7.5
+        },
+        {
+          "type": "http",
+          "count": 2,
+          "sharePct": 5.0
+        }
+      ],
+      "noAuthDeclared": 11,
+      "medianOperations": 6.0,
+      "maxOperations": 123,
+      "totalOperations": 787,
+      "collectionIds": [
+        "messaging-email"
+      ],
+      "examples": [
+        {
+          "key": "circuitsandbox.net",
+          "name": "REST API Version 2",
+          "version": "2.9.235",
+          "operations": 123,
+          "paths": 100,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/circuitsandbox.net/2.9.235/openapi.json"
+        },
+        {
+          "key": "signl4.com",
+          "name": "SIGNL4 API",
+          "version": "v1",
+          "operations": 101,
+          "paths": 84,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.1",
+          "url": "https://api.apis.guru/v2/specs/signl4.com/v1/openapi.json"
+        },
+        {
+          "key": "telegram.org",
+          "name": "Telegram Bot API",
+          "version": "5.0.0",
+          "operations": 74,
+          "paths": 74,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/telegram.org/5.0.0/openapi.json"
+        }
+      ],
+      "guide": "Messaging contains 40 APIs: 39 (97.5%) have a directory description and 40 have parsed spec insights. The most frequent declared authentication schemes are basic (13 APIs), bearer (11 APIs), apiKey (7 APIs); 11 APIs declare none. Among parsed specs the median operation count is 6 and the maximum is 123. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Collaboration",
+      "apiCount": 38,
+      "describedCount": 37,
+      "describedSharePct": 97.4,
+      "insightsOk": 38,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "oauth2",
+          "count": 6,
+          "sharePct": 15.8
+        },
+        {
+          "type": "basic",
+          "count": 2,
+          "sharePct": 5.3
+        },
+        {
+          "type": "apiKey",
+          "count": 1,
+          "sharePct": 2.6
+        }
+      ],
+      "noAuthDeclared": 29,
+      "medianOperations": 512.5,
+      "maxOperations": 938,
+      "totalOperations": 16248,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "github.com:ghec",
+          "name": "GitHub v3 REST API",
+          "version": "1.1.4",
+          "operations": 938,
+          "paths": 606,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.3",
+          "url": "https://api.apis.guru/v2/specs/github.com/ghec/1.1.4/openapi.json"
+        },
+        {
+          "key": "github.com:ghec.2022-11-28",
+          "name": "GitHub v3 REST API",
+          "version": "1.1.4",
+          "operations": 938,
+          "paths": 606,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.3",
+          "url": "https://api.apis.guru/v2/specs/github.com/ghec.2022-11-28/1.1.4/openapi.json"
+        },
+        {
+          "key": "github.com:ghes-3.8",
+          "name": "GitHub v3 REST API",
+          "version": "1.1.4",
+          "operations": 869,
+          "paths": 549,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.3",
+          "url": "https://api.apis.guru/v2/specs/github.com/ghes-3.8/1.1.4/openapi.json"
+        }
+      ],
+      "guide": "Collaboration contains 38 APIs: 37 (97.4%) have a directory description and 38 have parsed spec insights. The most frequent declared authentication schemes are oauth2 (6 APIs), basic (2 APIs), apiKey (1 APIs); 29 APIs declare none. Among parsed specs the median operation count is 512 and the maximum is 938. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Payment",
+      "apiCount": 31,
+      "describedCount": 29,
+      "describedSharePct": 93.5,
+      "insightsOk": 31,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 27,
+          "sharePct": 87.1
+        },
+        {
+          "type": "basic",
+          "count": 25,
+          "sharePct": 80.6
+        },
+        {
+          "type": "bearer",
+          "count": 1,
+          "sharePct": 3.2
+        },
+        {
+          "type": "http",
+          "count": 1,
+          "sharePct": 3.2
+        },
+        {
+          "type": "oauth2",
+          "count": 1,
+          "sharePct": 3.2
+        }
+      ],
+      "noAuthDeclared": 2,
+      "medianOperations": 6,
+      "maxOperations": 200,
+      "totalOperations": 729,
+      "collectionIds": [
+        "payments-finance"
+      ],
+      "examples": [
+        {
+          "key": "squareup.com",
+          "name": "Square Connect API",
+          "version": "2.0",
+          "operations": 200,
+          "paths": 159,
+          "auth": [
+            "apiKey",
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/squareup.com/2.0/openapi.json"
+        },
+        {
+          "key": "rebilly.com",
+          "name": "Rebilly REST API",
+          "version": "2.1",
+          "operations": 184,
+          "paths": 105,
+          "auth": [
+            "apiKey",
+            "bearer"
+          ],
+          "specVersion": "OpenAPI 3.0.3",
+          "url": "https://api.apis.guru/v2/specs/rebilly.com/2.1/openapi.json"
+        },
+        {
+          "key": "adyen.com:ManagementService",
+          "name": "Management API",
+          "version": "1",
+          "operations": 119,
+          "paths": 73,
+          "auth": [
+            "apiKey",
+            "basic"
+          ],
+          "specVersion": "OpenAPI 3.1.0",
+          "url": "https://api.apis.guru/v2/specs/adyen.com/ManagementService/1/openapi.json"
+        }
+      ],
+      "guide": "Payment contains 31 APIs: 29 (93.5%) have a directory description and 31 have parsed spec insights. The most frequent declared authentication schemes are apiKey (27 APIs), basic (25 APIs), bearer (1 APIs); 2 APIs declare none. Among parsed specs the median operation count is 6 and the maximum is 200. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Travel",
+      "apiCount": 31,
+      "describedCount": 31,
+      "describedSharePct": 100.0,
+      "insightsOk": 31,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [],
+      "noAuthDeclared": 31,
+      "medianOperations": 1,
+      "maxOperations": 3,
+      "totalOperations": 41,
+      "collectionIds": [
+        "maps-travel-transport"
+      ],
+      "examples": [
+        {
+          "key": "amadeus.com:amadeus-points-of-interest",
+          "name": "Points of Interest",
+          "version": "1.1.1",
+          "operations": 3,
+          "paths": 3,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-points-of-interest/1.1.1/swagger.json"
+        },
+        {
+          "key": "amadeus.com:amadeus-safe-place-",
+          "name": "Safe Place",
+          "version": "1.0.0",
+          "operations": 3,
+          "paths": 3,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-safe-place-/1.0.0/swagger.json"
+        },
+        {
+          "key": "amadeus.com:amadeus-tours-and-activities",
+          "name": "Tours and Activities",
+          "version": "1.0.2",
+          "operations": 3,
+          "paths": 3,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-tours-and-activities/1.0.2/swagger.json"
+        }
+      ],
+      "guide": "Travel contains 31 APIs: 31 (100.0%) have a directory description and 31 have parsed spec insights. No authentication scheme is declared in the parsed specs. Among parsed specs the median operation count is 1 and the maximum is 3. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Transport",
+      "apiCount": 29,
+      "describedCount": 24,
+      "describedSharePct": 82.8,
+      "insightsOk": 29,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 12,
+          "sharePct": 41.4
+        },
+        {
+          "type": "oauth2",
+          "count": 3,
+          "sharePct": 10.3
+        },
+        {
+          "type": "basic",
+          "count": 1,
+          "sharePct": 3.4
+        }
+      ],
+      "noAuthDeclared": 13,
+      "medianOperations": 6,
+      "maxOperations": 84,
+      "totalOperations": 397,
+      "collectionIds": [
+        "maps-travel-transport"
+      ],
+      "examples": [
+        {
+          "key": "shipengine.com",
+          "name": "ShipEngine API",
+          "version": "1.1.202303022103",
+          "operations": 84,
+          "paths": 62,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/shipengine.com/1.1.202303022103/openapi.json"
+        },
+        {
+          "key": "tfl.gov.uk",
+          "name": "Transport for London Unified API",
+          "version": "v1",
+          "operations": 84,
+          "paths": 84,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/tfl.gov.uk/v1/openapi.json"
+        },
+        {
+          "key": "ptv.vic.gov.au",
+          "name": "PTV Timetable API - Version 3",
+          "version": "v3",
+          "operations": 26,
+          "paths": 26,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/ptv.vic.gov.au/v3/openapi.json"
+        }
+      ],
+      "guide": "Transport contains 29 APIs: 24 (82.8%) have a directory description and 29 have parsed spec insights. The most frequent declared authentication schemes are apiKey (12 APIs), oauth2 (3 APIs), basic (1 APIs); 13 APIs declare none. Among parsed specs the median operation count is 6 and the maximum is 84. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Security",
+      "apiCount": 23,
+      "describedCount": 19,
+      "describedSharePct": 82.6,
+      "insightsOk": 23,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 5,
+          "sharePct": 21.7
+        },
+        {
+          "type": "bearer",
+          "count": 4,
+          "sharePct": 17.4
+        },
+        {
+          "type": "basic",
+          "count": 2,
+          "sharePct": 8.7
+        },
+        {
+          "type": "oauth2",
+          "count": 2,
+          "sharePct": 8.7
+        },
+        {
+          "type": "http",
+          "count": 1,
+          "sharePct": 4.3
+        }
+      ],
+      "noAuthDeclared": 12,
+      "medianOperations": 12,
+      "maxOperations": 96,
+      "totalOperations": 463,
+      "collectionIds": [
+        "security-identity"
+      ],
+      "examples": [
+        {
+          "key": "threatjammer.com",
+          "name": "ThreatJammer.com User API",
+          "version": "1.2.20",
+          "operations": 96,
+          "paths": 81,
+          "auth": [
+            "bearer"
+          ],
+          "specVersion": "OpenAPI 3.0.2",
+          "url": "https://api.apis.guru/v2/specs/threatjammer.com/1.2.20/openapi.json"
+        },
+        {
+          "key": "ix-api.net",
+          "name": "IX-API",
+          "version": "2.1.0",
+          "operations": 78,
+          "paths": 45,
+          "auth": [
+            "bearer"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/ix-api.net/2.1.0/openapi.json"
+        },
+        {
+          "key": "n-auth.com",
+          "name": "nextAuth API",
+          "version": "2.2",
+          "operations": 55,
+          "paths": 34,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/n-auth.com/2.2/swagger.json"
+        }
+      ],
+      "guide": "Security contains 23 APIs: 19 (82.6%) have a directory description and 23 have parsed spec insights. The most frequent declared authentication schemes are apiKey (5 APIs), bearer (4 APIs), basic (2 APIs); 12 APIs declare none. Among parsed specs the median operation count is 12 and the maximum is 96. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Hosting",
+      "apiCount": 20,
+      "describedCount": 9,
+      "describedSharePct": 45.0,
+      "insightsOk": 20,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 3,
+          "sharePct": 15.0
+        },
+        {
+          "type": "bearer",
+          "count": 3,
+          "sharePct": 15.0
+        },
+        {
+          "type": "oauth2",
+          "count": 2,
+          "sharePct": 10.0
+        }
+      ],
+      "noAuthDeclared": 14,
+      "medianOperations": 5.5,
+      "maxOperations": 290,
+      "totalOperations": 887,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "digitalocean.com",
+          "name": "DigitalOcean API",
+          "version": "2.0",
+          "operations": 290,
+          "paths": 183,
+          "auth": [
+            "bearer"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/digitalocean.com/2.0/openapi.json"
+        },
+        {
+          "key": "hetzner.cloud",
+          "name": "Hetzner Cloud API",
+          "version": "1.0.0",
+          "operations": 144,
+          "paths": 112,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/hetzner.cloud/1.0.0/openapi.json"
+        },
+        {
+          "key": "vercel.com",
+          "name": "Vercel API",
+          "version": "0.0.1",
+          "operations": 113,
+          "paths": 85,
+          "auth": [
+            "bearer",
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.1.0",
+          "url": "https://api.apis.guru/v2/specs/vercel.com/0.0.1/openapi.json"
+        }
+      ],
+      "guide": "Hosting contains 20 APIs: 9 (45.0%) have a directory description and 20 have parsed spec insights. The most frequent declared authentication schemes are apiKey (3 APIs), bearer (3 APIs), oauth2 (2 APIs); 14 APIs declare none. Among parsed specs the median operation count is 5 and the maximum is 290. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Tools",
+      "apiCount": 20,
+      "describedCount": 13,
+      "describedSharePct": 65.0,
+      "insightsOk": 20,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 13,
+          "sharePct": 65.0
+        },
+        {
+          "type": "oauth2",
+          "count": 2,
+          "sharePct": 10.0
+        },
+        {
+          "type": "basic",
+          "count": 1,
+          "sharePct": 5.0
+        }
+      ],
+      "noAuthDeclared": 4,
+      "medianOperations": 15.5,
+      "maxOperations": 2958,
+      "totalOperations": 4604,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "autotask.net",
+          "name": "Datto|Autotask PSA Rest API",
+          "version": "v1",
+          "operations": 2958,
+          "paths": 2031,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/autotask.net/v1/swagger.json"
+        },
+        {
+          "key": "alertersystem.com",
+          "name": "Alerter System API",
+          "version": "1.6.0",
+          "operations": 422,
+          "paths": 186,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/alertersystem.com/1.6.0/openapi.json"
+        },
+        {
+          "key": "xtrf.eu",
+          "name": "XTRF Home Portal API",
+          "version": "2.0",
+          "operations": 284,
+          "paths": 224,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.1",
+          "url": "https://api.apis.guru/v2/specs/xtrf.eu/2.0/openapi.json"
+        }
+      ],
+      "guide": "Tools contains 20 APIs: 13 (65.0%) have a directory description and 20 have parsed spec insights. The most frequent declared authentication schemes are apiKey (13 APIs), oauth2 (2 APIs), basic (1 APIs); 4 APIs declare none. Among parsed specs the median operation count is 15 and the maximum is 2,958. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Marketing",
+      "apiCount": 19,
+      "describedCount": 17,
+      "describedSharePct": 89.5,
+      "insightsOk": 19,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 11,
+          "sharePct": 57.9
+        },
+        {
+          "type": "oauth2",
+          "count": 11,
+          "sharePct": 57.9
+        },
+        {
+          "type": "basic",
+          "count": 1,
+          "sharePct": 5.3
+        }
+      ],
+      "noAuthDeclared": 5,
+      "medianOperations": 5,
+      "maxOperations": 104,
+      "totalOperations": 321,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "clickmeter.com",
+          "name": "ClickMeter API",
+          "version": "v2",
+          "operations": 104,
+          "paths": 75,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/clickmeter.com/v2/openapi.json"
+        },
+        {
+          "key": "vestorly.com",
+          "name": "Vestorly API",
+          "version": "1.0.0",
+          "operations": 51,
+          "paths": 30,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/vestorly.com/1.0.0/swagger.json"
+        },
+        {
+          "key": "adobe.com:aem",
+          "name": "Adobe Experience Manager (AEM) API",
+          "version": "3.7.1-pre.0",
+          "operations": 48,
+          "paths": 43,
+          "auth": [
+            "basic"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/adobe.com/aem/3.7.1-pre.0/openapi.json"
+        }
+      ],
+      "guide": "Marketing contains 19 APIs: 17 (89.5%) have a directory description and 19 have parsed spec insights. The most frequent declared authentication schemes are apiKey (11 APIs), oauth2 (11 APIs), basic (1 APIs); 5 APIs declare none. Among parsed specs the median operation count is 5 and the maximum is 104. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "IoT",
+      "apiCount": 18,
+      "describedCount": 16,
+      "describedSharePct": 88.9,
+      "insightsOk": 18,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 8,
+          "sharePct": 44.4
+        },
+        {
+          "type": "basic",
+          "count": 4,
+          "sharePct": 22.2
+        },
+        {
+          "type": "oauth2",
+          "count": 1,
+          "sharePct": 5.6
+        }
+      ],
+      "noAuthDeclared": 5,
+      "medianOperations": 42.5,
+      "maxOperations": 356,
+      "totalOperations": 1516,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "gambitcomm.local:mimic",
+          "name": "MIMIC REST API",
+          "version": "21.00",
+          "operations": 356,
+          "paths": 356,
+          "auth": [
+            "basic"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/gambitcomm.local/mimic/21.00/openapi.json"
+        },
+        {
+          "key": "meraki.com",
+          "name": "Meraki Dashboard API",
+          "version": "0.0.0-streaming",
+          "operations": 263,
+          "paths": 184,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/meraki.com/0.0.0-streaming/openapi.json"
+        },
+        {
+          "key": "clearblade.com",
+          "name": "ClearBlade API",
+          "version": "3.0",
+          "operations": 220,
+          "paths": 133,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/clearblade.com/3.0/swagger.json"
+        }
+      ],
+      "guide": "IoT contains 18 APIs: 16 (88.9%) have a directory description and 18 have parsed spec insights. The most frequent declared authentication schemes are apiKey (8 APIs), basic (4 APIs), oauth2 (1 APIs); 5 APIs declare none. Among parsed specs the median operation count is 42 and the maximum is 356. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Social",
+      "apiCount": 17,
+      "describedCount": 13,
+      "describedSharePct": 76.5,
+      "insightsOk": 17,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "oauth2",
+          "count": 7,
+          "sharePct": 41.2
+        },
+        {
+          "type": "apiKey",
+          "count": 5,
+          "sharePct": 29.4
+        },
+        {
+          "type": "bearer",
+          "count": 2,
+          "sharePct": 11.8
+        },
+        {
+          "type": "http",
+          "count": 1,
+          "sharePct": 5.9
+        }
+      ],
+      "noAuthDeclared": 7,
+      "medianOperations": 41,
+      "maxOperations": 186,
+      "totalOperations": 982,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "cpy.re:peertube",
+          "name": "PeerTube",
+          "version": "5.1.0",
+          "operations": 186,
+          "paths": 153,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/cpy.re/peertube/5.1.0/openapi.json"
+        },
+        {
+          "key": "mastodon.local",
+          "name": "Mastodon API Specification (https://github.com/mastodon/mastodon)",
+          "version": "1.0",
+          "operations": 127,
+          "paths": 106,
+          "auth": [
+            "bearer",
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.3",
+          "url": "https://api.apis.guru/v2/specs/mastodon.local/1.0/openapi.json"
+        },
+        {
+          "key": "spoonacular.com",
+          "name": "spoonacular API",
+          "version": "1.1",
+          "operations": 99,
+          "paths": 97,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/spoonacular.com/1.1/openapi.json"
+        }
+      ],
+      "guide": "Social contains 17 APIs: 13 (76.5%) have a directory description and 17 have parsed spec insights. The most frequent declared authentication schemes are oauth2 (7 APIs), apiKey (5 APIs), bearer (2 APIs); 7 APIs declare none. Among parsed specs the median operation count is 41 and the maximum is 186. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Email",
+      "apiCount": 13,
+      "describedCount": 12,
+      "describedSharePct": 92.3,
+      "insightsOk": 13,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 3,
+          "sharePct": 23.1
+        },
+        {
+          "type": "bearer",
+          "count": 2,
+          "sharePct": 15.4
+        },
+        {
+          "type": "basic",
+          "count": 1,
+          "sharePct": 7.7
+        }
+      ],
+      "noAuthDeclared": 7,
+      "medianOperations": 23,
+      "maxOperations": 334,
+      "totalOperations": 776,
+      "collectionIds": [
+        "messaging-email"
+      ],
+      "examples": [
+        {
+          "key": "sendgrid.com",
+          "name": "Email Activity (beta)",
+          "version": "1.0.0",
+          "operations": 334,
+          "paths": 201,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/sendgrid.com/1.0.0/openapi.json"
+        },
+        {
+          "key": "clicksend.com",
+          "name": "ClickSend REST API v3",
+          "version": "1.0.0",
+          "operations": 205,
+          "paths": 150,
+          "auth": [
+            "basic"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/clicksend.com/1.0.0/openapi.json"
+        },
+        {
+          "key": "mandrillapp.com",
+          "name": "Mandrill",
+          "version": "1.0",
+          "operations": 90,
+          "paths": 90,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/mandrillapp.com/1.0/swagger.json"
+        }
+      ],
+      "guide": "Email contains 13 APIs: 12 (92.3%) have a directory description and 13 have parsed spec insights. The most frequent declared authentication schemes are apiKey (3 APIs), bearer (2 APIs), basic (1 APIs); 7 APIs declare none. Among parsed specs the median operation count is 23 and the maximum is 334. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Enterprise",
+      "apiCount": 11,
+      "describedCount": 9,
+      "describedSharePct": 81.8,
+      "insightsOk": 11,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 4,
+          "sharePct": 36.4
+        },
+        {
+          "type": "basic",
+          "count": 2,
+          "sharePct": 18.2
+        },
+        {
+          "type": "bearer",
+          "count": 1,
+          "sharePct": 9.1
+        }
+      ],
+      "noAuthDeclared": 5,
+      "medianOperations": 120,
+      "maxOperations": 844,
+      "totalOperations": 3122,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "netbox.dev",
+          "name": "NetBox API",
+          "version": "3.4",
+          "operations": 844,
+          "paths": 210,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/netbox.dev/3.4/openapi.json"
+        },
+        {
+          "key": "mist.com",
+          "name": "Mist API",
+          "version": "0.36.1",
+          "operations": 775,
+          "paths": 537,
+          "auth": [
+            "apiKey",
+            "basic"
+          ],
+          "specVersion": "OpenAPI 3.0.1",
+          "url": "https://api.apis.guru/v2/specs/mist.com/0.36.1/openapi.json"
+        },
+        {
+          "key": "loket.nl",
+          "name": "Loket.nl API",
+          "version": "V2",
+          "operations": 641,
+          "paths": 407,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.2",
+          "url": "https://api.apis.guru/v2/specs/loket.nl/V2/openapi.json"
+        }
+      ],
+      "guide": "Enterprise contains 11 APIs: 9 (81.8%) have a directory description and 11 have parsed spec insights. The most frequent declared authentication schemes are apiKey (4 APIs), basic (2 APIs), bearer (1 APIs); 5 APIs declare none. Among parsed specs the median operation count is 120 and the maximum is 844. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Machine Learning",
+      "apiCount": 10,
+      "describedCount": 6,
+      "describedSharePct": 60.0,
+      "insightsOk": 10,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "bearer",
+          "count": 2,
+          "sharePct": 20.0
+        },
+        {
+          "type": "apiKey",
+          "count": 1,
+          "sharePct": 10.0
+        },
+        {
+          "type": "basic",
+          "count": 1,
+          "sharePct": 10.0
+        }
+      ],
+      "noAuthDeclared": 6,
+      "medianOperations": 12.0,
+      "maxOperations": 28,
+      "totalOperations": 113,
+      "collectionIds": [
+        "machine-learning"
+      ],
+      "examples": [
+        {
+          "key": "openai.com",
+          "name": "OpenAI API",
+          "version": "1.2.0",
+          "operations": 28,
+          "paths": 24,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/openai.com/1.2.0/openapi.json"
+        },
+        {
+          "key": "elevenlabs.io",
+          "name": "ElevenLabs API Documentation",
+          "version": "1.0",
+          "operations": 19,
+          "paths": 18,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.2",
+          "url": "https://api.apis.guru/v2/specs/elevenlabs.io/1.0/openapi.json"
+        },
+        {
+          "key": "datumbox.com",
+          "name": "api.datumbox.com",
+          "version": "1.0",
+          "operations": 14,
+          "paths": 14,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/datumbox.com/1.0/openapi.json"
+        }
+      ],
+      "guide": "Machine Learning contains 10 APIs: 6 (60.0%) have a directory description and 10 have parsed spec insights. The most frequent declared authentication schemes are bearer (2 APIs), apiKey (1 APIs), basic (1 APIs); 6 APIs declare none. Among parsed specs the median operation count is 12 and the maximum is 28. 1 curated collection draw from this category. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Data & Government",
+      "apiCount": 8,
+      "describedCount": 7,
+      "describedSharePct": 87.5,
+      "insightsOk": 8,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 2,
+          "sharePct": 25.0
+        }
+      ],
+      "noAuthDeclared": 6,
+      "medianOperations": 4.0,
+      "maxOperations": 27,
+      "totalOperations": 54,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "wikipathways.org",
+          "name": "WikiPathways Webservices",
+          "version": "1.0",
+          "operations": 27,
+          "paths": 27,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/wikipathways.org/1.0/openapi.json"
+        },
+        {
+          "key": "uspto.gov:bdss",
+          "name": "Bulk Data Storage System Services",
+          "version": "1.0.0",
+          "operations": 7,
+          "paths": 7,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/uspto.gov/bdss/1.0.0/swagger.json"
+        },
+        {
+          "key": "orghunter.com",
+          "name": "OrgHunter",
+          "version": "1.0.0",
+          "operations": 6,
+          "paths": 6,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/orghunter.com/1.0.0/swagger.json"
+        }
+      ],
+      "guide": "Data & Government contains 8 APIs: 7 (87.5%) have a directory description and 8 have parsed spec insights. The most frequent declared authentication schemes are apiKey (2 APIs); 6 APIs declare none. Among parsed specs the median operation count is 4 and the maximum is 27. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Customer Relation",
+      "apiCount": 7,
+      "describedCount": 6,
+      "describedSharePct": 85.7,
+      "insightsOk": 7,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "oauth2",
+          "count": 3,
+          "sharePct": 42.9
+        },
+        {
+          "type": "apiKey",
+          "count": 2,
+          "sharePct": 28.6
+        },
+        {
+          "type": "bearer",
+          "count": 1,
+          "sharePct": 14.3
+        }
+      ],
+      "noAuthDeclared": 2,
+      "medianOperations": 16,
+      "maxOperations": 263,
+      "totalOperations": 450,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "drchrono.com",
+          "name": "drchrono.com",
+          "version": "v4 (Hunt Valley)",
+          "operations": 263,
+          "paths": 131,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/drchrono.com/v4 (Hunt Valley)/openapi.json"
+        },
+        {
+          "key": "salesloft.com",
+          "name": "SalesLoft Platform",
+          "version": "v2",
+          "operations": 118,
+          "paths": 86,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/salesloft.com/v2/openapi.json"
+        },
+        {
+          "key": "orbit.love",
+          "name": "Orbit API",
+          "version": "v1",
+          "operations": 33,
+          "paths": 21,
+          "auth": [
+            "apiKey",
+            "bearer"
+          ],
+          "specVersion": "OpenAPI 3.0.1",
+          "url": "https://api.apis.guru/v2/specs/orbit.love/v1/openapi.json"
+        }
+      ],
+      "guide": "Customer Relation contains 7 APIs: 6 (85.7%) have a directory description and 7 have parsed spec insights. The most frequent declared authentication schemes are oauth2 (3 APIs), apiKey (2 APIs), bearer (1 APIs); 2 APIs declare none. Among parsed specs the median operation count is 16 and the maximum is 263. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Search",
+      "apiCount": 6,
+      "describedCount": 6,
+      "describedSharePct": 100.0,
+      "insightsOk": 6,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 2,
+          "sharePct": 33.3
+        }
+      ],
+      "noAuthDeclared": 4,
+      "medianOperations": 9.5,
+      "maxOperations": 52,
+      "totalOperations": 97,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "visagecloud.com",
+          "name": "VisageCloud",
+          "version": "1.1",
+          "operations": 52,
+          "paths": 36,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/visagecloud.com/1.1/swagger.json"
+        },
+        {
+          "key": "clarify.io",
+          "name": "api.clarify.io",
+          "version": "1.3.7",
+          "operations": 21,
+          "paths": 10,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/clarify.io/1.3.7/swagger.json"
+        },
+        {
+          "key": "owler.com",
+          "name": "Owler",
+          "version": "1.0.0",
+          "operations": 13,
+          "paths": 13,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/owler.com/1.0.0/swagger.json"
+        }
+      ],
+      "guide": "Search contains 6 APIs: 6 (100.0%) have a directory description and 6 have parsed spec insights. The most frequent declared authentication schemes are apiKey (2 APIs); 4 APIs declare none. Among parsed specs the median operation count is 9 and the maximum is 52. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Education",
+      "apiCount": 5,
+      "describedCount": 4,
+      "describedSharePct": 80.0,
+      "insightsOk": 5,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "oauth2",
+          "count": 3,
+          "sharePct": 60.0
+        },
+        {
+          "type": "apiKey",
+          "count": 2,
+          "sharePct": 40.0
+        }
+      ],
+      "noAuthDeclared": 1,
+      "medianOperations": 34,
+      "maxOperations": 84,
+      "totalOperations": 190,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "iqualify.com",
+          "name": "iQualify Management API",
+          "version": "v1",
+          "operations": 84,
+          "paths": 74,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/iqualify.com/v1/openapi.json"
+        },
+        {
+          "key": "clever.com",
+          "name": "Data API",
+          "version": "1.2.0",
+          "operations": 44,
+          "paths": 44,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/clever.com/1.2.0/openapi.json"
+        },
+        {
+          "key": "learnifier.com",
+          "name": "Learnifier",
+          "version": "1.1.0",
+          "operations": 34,
+          "paths": 24,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/learnifier.com/1.1.0/swagger.json"
+        }
+      ],
+      "guide": "Education contains 5 APIs: 4 (80.0%) have a directory description and 5 have parsed spec insights. The most frequent declared authentication schemes are oauth2 (3 APIs), apiKey (2 APIs); 1 APIs declare none. Among parsed specs the median operation count is 34 and the maximum is 84. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Backend",
+      "apiCount": 3,
+      "describedCount": 2,
+      "describedSharePct": 66.7,
+      "insightsOk": 3,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 1,
+          "sharePct": 33.3
+        },
+        {
+          "type": "oauth2",
+          "count": 1,
+          "sharePct": 33.3
+        }
+      ],
+      "noAuthDeclared": 1,
+      "medianOperations": 15,
+      "maxOperations": 26,
+      "totalOperations": 51,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "climatekuul.com",
+          "name": "climateKuul live",
+          "version": "1.0",
+          "operations": 26,
+          "paths": 26,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/climatekuul.com/1.0/openapi.json"
+        },
+        {
+          "key": "pinecone.io",
+          "name": "Pinecone API",
+          "version": "20230401.1",
+          "operations": 15,
+          "paths": 10,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.2",
+          "url": "https://api.apis.guru/v2/specs/pinecone.io/20230401.1/openapi.json"
+        },
+        {
+          "key": "googleapis.com:replicapool",
+          "name": "Replica Pool",
+          "version": "v1beta1",
+          "operations": 10,
+          "paths": 7,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/googleapis.com/replicapool/v1beta1/openapi.json"
+        }
+      ],
+      "guide": "Backend contains 3 APIs: 2 (66.7%) have a directory description and 3 have parsed spec insights. The most frequent declared authentication schemes are apiKey (1 APIs), oauth2 (1 APIs); 1 APIs declare none. Among parsed specs the median operation count is 15 and the maximum is 26. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Forms",
+      "apiCount": 2,
+      "describedCount": 2,
+      "describedSharePct": 100.0,
+      "insightsOk": 2,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 2,
+          "sharePct": 100.0
+        }
+      ],
+      "noAuthDeclared": 0,
+      "medianOperations": 5.0,
+      "maxOperations": 8,
+      "totalOperations": 10,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "qualtrics.com",
+          "name": "Qualtrics API",
+          "version": "0.2",
+          "operations": 8,
+          "paths": 6,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/qualtrics.com/0.2/openapi.json"
+        },
+        {
+          "key": "va.gov:forms",
+          "name": "VA Forms",
+          "version": "0.0.0",
+          "operations": 2,
+          "paths": 2,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/va.gov/forms/0.0.0/openapi.json"
+        }
+      ],
+      "guide": "Forms contains 2 APIs: 2 (100.0%) have a directory description and 2 have parsed spec insights. The most frequent declared authentication schemes are apiKey (2 APIs). Among parsed specs the median operation count is 5 and the maximum is 8. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Healthcare",
+      "apiCount": 2,
+      "describedCount": 2,
+      "describedSharePct": 100.0,
+      "insightsOk": 2,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [],
+      "noAuthDeclared": 2,
+      "medianOperations": 17.5,
+      "maxOperations": 20,
+      "totalOperations": 35,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "infermedica.com",
+          "name": "Infermedica API",
+          "version": "v2",
+          "operations": 20,
+          "paths": 20,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/infermedica.com/v2/swagger.json"
+        },
+        {
+          "key": "patientview.org",
+          "name": "PatientView",
+          "version": "1.0",
+          "operations": 15,
+          "paths": 14,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/patientview.org/1.0/openapi.json"
+        }
+      ],
+      "guide": "Healthcare contains 2 APIs: 2 (100.0%) have a directory description and 2 have parsed spec insights. No authentication scheme is declared in the parsed specs. Among parsed specs the median operation count is 17 and the maximum is 20. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Hospitality",
+      "apiCount": 2,
+      "describedCount": 0,
+      "describedSharePct": 0.0,
+      "insightsOk": 2,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [],
+      "noAuthDeclared": 2,
+      "medianOperations": 20.0,
+      "maxOperations": 21,
+      "totalOperations": 40,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "hetras-certification.net:hotel",
+          "name": "hetras Hotel API Version 0",
+          "version": "v0",
+          "operations": 21,
+          "paths": 18,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/hetras-certification.net/hotel/v0/swagger.json"
+        },
+        {
+          "key": "hetras-certification.net:booking",
+          "name": "hetras Booking API Version 0",
+          "version": "v0",
+          "operations": 19,
+          "paths": 17,
+          "auth": [],
+          "specVersion": "Swagger 2.0",
+          "url": "https://api.apis.guru/v2/specs/hetras-certification.net/booking/v0/swagger.json"
+        }
+      ],
+      "guide": "Hospitality contains 2 APIs: 0 (0.0%) have a directory description and 2 have parsed spec insights. No authentication scheme is declared in the parsed specs. Among parsed specs the median operation count is 20 and the maximum is 21. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Monitoring",
+      "apiCount": 2,
+      "describedCount": 2,
+      "describedSharePct": 100.0,
+      "insightsOk": 2,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "bearer",
+          "count": 2,
+          "sharePct": 100.0
+        }
+      ],
+      "noAuthDeclared": 0,
+      "medianOperations": 131.5,
+      "maxOperations": 147,
+      "totalOperations": 263,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "probely.com",
+          "name": "Probely Developers",
+          "version": "1.2.0",
+          "operations": 147,
+          "paths": 99,
+          "auth": [
+            "bearer"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/probely.com/1.2.0/openapi.json"
+        },
+        {
+          "key": "rumble.run",
+          "name": "Rumble API (deprecated)",
+          "version": "2.15.0",
+          "operations": 116,
+          "paths": 86,
+          "auth": [
+            "bearer"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/rumble.run/2.15.0/openapi.json"
+        }
+      ],
+      "guide": "Monitoring contains 2 APIs: 2 (100.0%) have a directory description and 2 have parsed spec insights. The most frequent declared authentication schemes are bearer (2 APIs). Among parsed specs the median operation count is 131 and the maximum is 147. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Google",
+      "apiCount": 1,
+      "describedCount": 1,
+      "describedSharePct": 100.0,
+      "insightsOk": 1,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [],
+      "noAuthDeclared": 1,
+      "medianOperations": 23,
+      "maxOperations": 23,
+      "totalOperations": 23,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "google.com",
+          "name": "Travel Partner API",
+          "version": "v3",
+          "operations": 23,
+          "paths": 17,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/google.com/v3/openapi.json"
+        }
+      ],
+      "guide": "Google contains 1 APIs: 1 (100.0%) have a directory description and 1 have parsed spec insights. No authentication scheme is declared in the parsed specs. Among parsed specs the median operation count is 23 and the maximum is 23. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Storage",
+      "apiCount": 1,
+      "describedCount": 1,
+      "describedSharePct": 100.0,
+      "insightsOk": 1,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [],
+      "noAuthDeclared": 1,
+      "medianOperations": 59,
+      "maxOperations": 59,
+      "totalOperations": 59,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "exavault.com",
+          "name": "ExaVault",
+          "version": "2.0",
+          "operations": 59,
+          "paths": 35,
+          "auth": [],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/exavault.com/2.0/openapi.json"
+        }
+      ],
+      "guide": "Storage contains 1 APIs: 1 (100.0%) have a directory description and 1 have parsed spec insights. No authentication scheme is declared in the parsed specs. Among parsed specs the median operation count is 59 and the maximum is 59. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Support",
+      "apiCount": 1,
+      "describedCount": 1,
+      "describedSharePct": 100.0,
+      "insightsOk": 1,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "oauth2",
+          "count": 1,
+          "sharePct": 100.0
+        }
+      ],
+      "noAuthDeclared": 0,
+      "medianOperations": 62,
+      "maxOperations": 62,
+      "totalOperations": 62,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "twinehealth.com",
+          "name": "Fitbit Plus API",
+          "version": "v7.78.1",
+          "operations": 62,
+          "paths": 46,
+          "auth": [
+            "oauth2"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/twinehealth.com/v7.78.1/openapi.json"
+        }
+      ],
+      "guide": "Support contains 1 APIs: 1 (100.0%) have a directory description and 1 have parsed spec insights. The most frequent declared authentication schemes are oauth2 (1 APIs). Among parsed specs the median operation count is 62 and the maximum is 62. Examples below are the three APIs with the most documented operations."
+    },
+    {
+      "category": "Time Management",
+      "apiCount": 1,
+      "describedCount": 1,
+      "describedSharePct": 100.0,
+      "insightsOk": 1,
+      "insightsFailed": 0,
+      "insightsCoveragePct": 100.0,
+      "topAuth": [
+        {
+          "type": "apiKey",
+          "count": 1,
+          "sharePct": 100.0
+        }
+      ],
+      "noAuthDeclared": 0,
+      "medianOperations": 290,
+      "maxOperations": 290,
+      "totalOperations": 290,
+      "collectionIds": [],
+      "examples": [
+        {
+          "key": "apacta.com",
+          "name": "Apacta",
+          "version": "0.0.42",
+          "operations": 290,
+          "paths": 185,
+          "auth": [
+            "apiKey"
+          ],
+          "specVersion": "OpenAPI 3.0.0",
+          "url": "https://api.apis.guru/v2/specs/apacta.com/0.0.42/openapi.json"
+        }
+      ],
+      "guide": "Time Management contains 1 APIs: 1 (100.0%) have a directory description and 1 have parsed spec insights. The most frequent declared authentication schemes are apiKey (1 APIs). Among parsed specs the median operation count is 290 and the maximum is 290. Examples below are the three APIs with the most documented operations."
+    }
+  ]
+}

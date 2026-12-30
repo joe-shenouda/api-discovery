@@ -58,6 +58,7 @@
     <p>Browse the complete APIs.guru directory of machine-readable OpenAPI specifications. Search, filter, and explore thousands of APIs from every category, all in one place.</p>
     <div class="hero-buttons">
       <a class="btn btn-primary" href="#" onclick="document.getElementById('search').scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){document.getElementById('search').focus()},400);return false">Explore APIs</a>
+      <a class="btn btn-outline" href="#collections">Collections &amp; guides →</a>
       <a class="btn btn-outline" href="https://apis.guru" target="_blank" rel="noopener noreferrer">About APIs.guru →</a>
     </div>
   </div>
@@ -84,9 +85,15 @@
           <span class="search-icon">🔍</span>
           <input class="search-input" id="search2" type="search" placeholder="Search APIs..." autocomplete="off" aria-label="Search the API directory">
         </div>
-        <select class="sort-select" id="sort">
+        <select class="sort-select" id="authFilter" aria-label="Filter by authentication">
+          <option value="">Any auth</option>
+        </select>
+        <label class="filter-check" for="insightOnly"><input type="checkbox" id="insightOnly"> Parsed specs only</label>
+        <select class="sort-select" id="sort" aria-label="Sort APIs">
           <option value="name">A to Z</option>
           <option value="name-desc">Z to A</option>
+          <option value="ops-desc">Most operations</option>
+          <option value="ops-asc">Fewest operations</option>
         </select>
         <span class="count-badge" id="count">2,529 APIs</span>
       </div>
@@ -266,6 +273,7 @@
       </div>
     </div>
 
+    <div class="collection-banner" id="collectionBanner" hidden></div>
     <div class="api-grid" id="grid"></div>
   </div>
 </section>
@@ -288,6 +296,19 @@
         <div class="comp-card"><div><h4>With Contact Info</h4><span class="comp-label">APIs with email</span></div><div class="comp-val secondary">685</div></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="section" id="collections" aria-labelledby="collectionsTitle">
+  <div class="section-inner">
+    <div class="section-label">Editorial depth</div>
+    <div class="section-title" id="collectionsTitle" style="margin-bottom:.4rem">Curated collections</div>
+    <p class="section-sub" id="collectionsNote" style="max-width:820px"></p>
+    <div class="collection-grid" id="collectionList"></div>
+    <div style="height:2.5rem"></div>
+    <div class="section-title" style="font-size:1.3rem;margin-bottom:.4rem">Category guides</div>
+    <p class="section-sub" id="guidesNote" style="max-width:820px"></p>
+    <div class="guide-grid" id="categoryGuides"></div>
   </div>
 </section>
 
