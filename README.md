@@ -17,10 +17,10 @@ Browse and search 2,529 machine-readable OpenAPI specifications from APIs.guru i
 | --- | --- |
 | OpenAPIs listed | 2,529 |
 | Categories | 38 |
-| Entries with descriptions | 2,217 |
+| Entries with descriptions | 2,218 |
 | Entries with a contact email | 685 |
-| Entries with a website URL | 970 |
-| Largest categories | Cloud 950, Open Data 292, Analytics 284, Developer Tools 150, Ecommerce 114, Financial 86 |
+| Entries with a website URL | 971 |
+| Largest categories | Cloud 950, Open Data 292, Analytics 284, Developer Tools 150, Ecommerce 114, Financial 87 |
 
 Each record carries `key`, `name`, `desc`, `version`, `category`, `email`, `url`, `swaggerUrl` and `updated`; every entry links to its machine-readable specification on `api.apis.guru`.
 
@@ -42,6 +42,8 @@ Each record carries `key`, `name`, `desc`, `version`, `category`, `email`, `url`
 | `data/apis.json` | The directory snapshot (2,529 records) |
 | `scripts/build.py` | Assembles `index.html` from `src/` and `data/` |
 | `scripts/check.py` | Build comparison, dataset invariants and HTML checks |
+| `scripts/refresh.py` | Upstream drift check and full snapshot refresh |
+| `scripts/link_check.py` | Owned and source URL checker used by the monthly link-check workflow |
 
 ## Build and test
 
@@ -49,15 +51,18 @@ Each record carries `key`, `name`, `desc`, `version`, `category`, `email`, `url`
 python scripts/build.py   # writes index.html
 python scripts/check.py   # must exit 0
 node --check src/app.js   # syntax check
+python scripts/refresh.py # read-only drift check against APIs.guru
 ```
 
-GitHub Actions runs the syntax check and `scripts/check.py` on every push and pull request.
+GitHub Actions runs the syntax check and `scripts/check.py` on every push and pull request. A separate monthly `Link check` workflow runs `scripts/link_check.py`.
 
 ## Data and refreshing
 
-- `data/apis.json` is a snapshot of the [APIs.guru](https://apis.guru/) openapi-directory (CC0-1.0, https://github.com/APIs-guru/openapi-directory). Specification links point at `https://api.apis.guru/v2/specs/...`.
-- To refresh: export a new snapshot from `https://api.apis.guru/v2/list.json` with the same nine fields into `data/apis.json`, update the static count strings in `src/index.template.html` (hero, stats strip, meta description/title) and `scripts/check.py`, then run `python scripts/build.py` and `python scripts/check.py`.
+- `data/apis.json` is a snapshot of the [APIs.guru](https://apis.guru/) openapi-directory (CC0-1.0, https://github.com/APIs-guru/openapi-directory), refreshed and verified on 30 December 2026. Specification links point at `https://api.apis.guru/v2/specs/...`.
+- `python scripts/refresh.py` compares the snapshot with the live upstream list from `https://api.apis.guru/v2/list.json`; `python scripts/refresh.py --write` fetches the list, picks each API's upstream preferred version, strips HTML and normalises dash punctuation, keeps the previous category when upstream has none, rewrites `data/apis.json`, the static counts and category cards in `src/index.template.html`, the snapshot table in this README and `index.html`, and then runs `scripts/check.py`.
+- Website values in `data/apis.json` must include a scheme (`https://`), because the detail modal renders them as links. The refresh normaliser adds `https://` when upstream omits it.
 - The directory reflects the snapshot date, not live changes at APIs.guru.
+- The monthly `Link check` workflow runs `scripts/link_check.py` against owned URLs, all 2,529 specification URLs and the unique website URLs. Hard 404/410/451 responses fail required checks; bot blocks, rate limits and timeouts are recorded as blocked or unverified, never as dead.
 
 ## License
 
