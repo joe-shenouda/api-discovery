@@ -22,22 +22,27 @@ def check(cond, msg):
 def main():
     data = json.loads((ROOT / "data" / "apis.json").read_text(encoding="utf-8"))
     index = (ROOT / "index.html").read_text(encoding="utf-8")
+    template = (ROOT / "src" / "index.template.html").read_text(encoding="utf-8")
+
+    total = len(data)
+    keys = ["key", "name", "desc", "version", "category", "email", "url", "swaggerUrl", "updated"]
+    cats = Counter((a.get("category") or "").strip() for a in data)
+    ncat = len([c for c in cats if c])
+    desc = sum(1 for a in data if (a.get("desc") or "").strip())
+    email = sum(1 for a in data if (a.get("email") or "").strip())
+    url = sum(1 for a in data if (a.get("url") or "").strip())
 
     check(build.render_index() == index, "index.html matches src/ + data/ build output")
-    check(isinstance(data, list) and len(data) == 2529, "apis.json holds 2,529 entries")
-    keys = ["key", "name", "desc", "version", "category", "email", "url", "swaggerUrl", "updated"]
-    check(all(keys == list(a.keys()) or set(keys) == set(a.keys()) for a in data), "every entry carries the 9 schema fields")
-    check(len({a["key"] for a in data}) == 2529, "API keys are unique")
+    check(isinstance(data, list) and total > 0, f"apis.json holds {total:,} entries")
+    check(all(list(a.keys()) == keys for a in data), "every entry carries the 9 schema fields in order")
+    check(len({a["key"] for a in data}) == total, "API keys are unique")
     check(all(str(a.get("swaggerUrl", "")).startswith("https://") for a in data), "every entry links an HTTPS specification")
     check(all(a.get("name") for a in data), "every entry has a name")
-    cats = Counter(a.get("category", "").strip() for a in data)
-    desc = sum(1 for a in data if a.get("desc"))
-    email = sum(1 for a in data if a.get("email"))
-    url = sum(1 for a in data if a.get("url"))
-    check(len(cats) == 38, f"category count is 38 (got {len(cats)})")
-    check(desc == 2217, f"entries with descriptions total 2,217 (got {desc})")
-    check(email == 685, f"entries with contact email total 685 (got {email})")
-    check(url == 970, f"entries with a website URL total 970 (got {url})")
+    check(all(not a.get("url") or re.match(r"^https?://", a["url"]) for a in data), "every website URL carries a scheme")
+    check(ncat > 0, f"category count is {ncat}")
+    check(desc > 0, f"entries with descriptions total {desc:,}")
+    check(email > 0, f"entries with contact email total {email}")
+    check(url > 0, f"entries with a website URL total {url}")
 
     m = re.search(r"var DATA = (\[.*?\]);\n", index, re.S)
     check(bool(m), "embedded DATA literal present in index.html")
@@ -46,18 +51,40 @@ def main():
         check(embedded == data, "embedded DATA equals data/apis.json")
 
     check(index.count("<h1") == 1, "index.html has exactly one <h1>")
-    for needle in [
+    check("{2529" not in index and "2.529" not in index and "2.217" not in index,
+          "no stale dotted formatting or literal hero braces")
+    needles = [
         '<link rel="canonical" href="https://www.shenouda.nl/api-directory/">',
-        "API Discovery: Browse 2529 OpenAPIs",
-        "2,529 machine-readable OpenAPI specifications",
-        "2.529", "2.217", "685", "38 categories",
-        'id="search"', 'id="catGrid"', 'id="grid"', 'id="modal"', 'id="count"', 'id="sort"',
+        f"API Discovery: Browse {total:,} OpenAPIs",
+        f"{total:,} machine-readable OpenAPI specifications",
+        f"{total:,} OpenAPIs",
+        f"{desc:,}",
+        f"{email}",
+        f"{ncat} categories",
+        f'id="search"', f'id="catGrid"', f'id="grid"', f'id="modal"', f'id="count"', f'id="sort"',
+        'role="dialog"', 'aria-modal="true"',
         "G-DYDFW7EL6L", "Also published on shenouda.nl", "All 213 projects",
-    ]:
+    ]
+    for needle in needles:
         check(needle in index, "index.html contains " + needle)
-    check("@@DATA@@" not in index and "@@STYLES@@" not in index and "@@SCRIPT@@" not in index, "no template placeholders left")
+    check("@@DATA@@" not in index and "@@STYLES@@" not in index and "@@SCRIPT@@" not in index,
+          "no template placeholders left")
+    check("\u2014" not in index and "\u2013" not in index, "no em/en dash characters in the built page")
 
-    print(f"apis={len(data)} categories={len(cats)} described={desc} contacts={email} urls={url}")
+    # static category cards must agree with the dataset
+    m_all = re.search(r'cat-card-all[^>]*>.*?<div class="cat-card-count">([\d,]+)</div>', template, re.S)
+    check(bool(m_all) and m_all.group(1) == format(total, ","), "All APIs card shows the current total")
+    cards_ok = True
+    for cat, n in cats.items():
+        if not cat:
+            continue
+        card = re.search(r'<div class="cat-card" data-cat="' + re.escape(cat) + r'">.*?<div class="cat-card-count">([\d,]+)</div>', template, re.S)
+        if not card or card.group(1) != format(n, ","):
+            cards_ok = False
+            errors.append(f"category card mismatch for {cat}: expected {n:,}")
+    check(cards_ok, "every category card shows its current data count")
+
+    print(f"apis={total} categories={ncat} described={desc} contacts={email} urls={url}")
     print("ERRORS:", len(errors))
     return 1 if errors else 0
 
