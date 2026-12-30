@@ -20,7 +20,10 @@ def render_index() -> str:
     styles = (ROOT / "src" / "styles.css").read_text(encoding="utf-8")
     app_js = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
     dataset = json.loads((ROOT / "data" / "apis.json").read_text(encoding="utf-8"))
-    script = "\nvar DATA = " + data_literal(dataset) + ";\n" + app_js
+    insights = json.loads((ROOT / "data" / "spec_insights.json").read_text(encoding="utf-8"))
+    guides = json.loads((ROOT / "data" / "guides.json").read_text(encoding="utf-8"))
+    script = ("\nvar DATA = " + data_literal(dataset) + ";\nvar INSIGHTS = " + data_literal(insights) +
+              ";\nvar GUIDES = " + data_literal(guides) + ";\n" + app_js)
     out = template.replace("@@STYLES@@", styles).replace("@@SCRIPT@@", script)
     if "@@STYLES@@" in out or "@@SCRIPT@@" in out:
         raise SystemExit("placeholder left in output")

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "snapshot": "2026-12-30",
+  "source": "https://api.apis.guru/v2/list.json",
+  "directory": "APIs.guru openapi-directory (CC0-1.0)",
+  "dataset": "data/apis.json",
+  "datasetSha256": "9d4fc47aaa7f51c0261ef06323bc37192223680659bb69d0a054f071ee25fd72",
+  "insights": "data/spec_insights.json",
+  "specCount": 2529,
+  "okCount": 2528,
+  "failedCount": 1,
+  "failureReasons": {
+    "too_large": 1
+  },
+  "totalRawBytes": 636424629,
+  "specDigest": "f7e63fe03768c9dfbb67cbfe1f52198f2e47aaf7c030eb86a03b4859187a6130",
+  "method": "GET each swaggerUrl with 8 workers, 2 retries, 30s timeout, gzip support and 64 MiB raw cap; extract only bounded fields; raw specs are cached outside git and never committed.",
+  "fields": [
+    "spec version",
+    "path count",
+    "operation count",
+    "auth types",
+    "first server",
+    "licence",
+    "up to 6 tags",
+    "raw SHA-256 prefix",
+    "raw byte size",
+    "explicit failure code"
+  ]
+}
