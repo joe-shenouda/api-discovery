@@ -3,11 +3,11 @@
   "snapshot": "2026-12-30",
   "generatedFrom": {
     "dataset": "data/apis.json",
-    "datasetSha256": "9d4fc47aaa7f51c0261ef06323bc37192223680659bb69d0a054f071ee25fd72",
+    "datasetSha256": "92ba2f0b8dc3badfebbb57172b409848aca45827a1ed0a40ae272d2f227022da",
     "insights": "data/spec_insights.json",
-    "insightsSha256": "523b6f4b3670b152322798650874488b2f10b76c06646dd5c2e772a3091981d8",
+    "insightsSha256": "833a00b16a8a6bbd7a5251c0c8fce4153327510dc3c3893844562b72ff93020e",
     "snapshot": "data/spec_snapshot.json",
-    "snapshotSha256": "d6e4f7e1a7d92f64e27ec5d7495bd223551670afe97b2d19eb6b40aae4154782"
+    "snapshotSha256": "5ca538a3ed835582324b9f5739a9d4613d0aea88f52b7e23db03760ab005ae77"
   },
   "criteria": {
     "collections": "Each collection lists its exact rule. Collections take category matches with a parsed spec insight, rank by operation count descending then name A-Z, and cap at 12 APIs. No manual weighting is applied.",

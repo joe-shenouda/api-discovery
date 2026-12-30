@@ -48,6 +48,11 @@ HEADERS = {
 }
 
 
+def sha_file(path: Path) -> str:
+    # Hash canonical LF bytes so Windows and Linux checkouts agree.
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
 def clean(value: object, limit: int) -> str:
     text = re.sub(r"\s+", " ", str(value or "")).strip()
     return text[:limit]
@@ -272,7 +277,7 @@ def main() -> int:
     if args.cache.startswith(".") and not Path(args.cache).is_absolute():
         cache_dir = ROOT / args.cache
     data = json.loads(DATA.read_text(encoding="utf-8"))
-    dataset_sha = hashlib.sha256(DATA.read_bytes()).hexdigest()
+    dataset_sha = sha_file(DATA)
     if args.refresh:
         for path in cache_dir.glob("*") if cache_dir.exists() else []:
             if path.suffix in (".json", ".err"):

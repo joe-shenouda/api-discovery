@@ -34,7 +34,8 @@ def extract_literal(text, marker):
 
 
 def sha(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    # Hash canonical LF bytes so Windows and Linux checkouts agree.
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def main():

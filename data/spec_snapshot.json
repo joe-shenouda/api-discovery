@@ -4,7 +4,7 @@
   "source": "https://api.apis.guru/v2/list.json",
   "directory": "APIs.guru openapi-directory (CC0-1.0)",
   "dataset": "data/apis.json",
-  "datasetSha256": "9d4fc47aaa7f51c0261ef06323bc37192223680659bb69d0a054f071ee25fd72",
+  "datasetSha256": "92ba2f0b8dc3badfebbb57172b409848aca45827a1ed0a40ae272d2f227022da",
   "insights": "data/spec_insights.json",
   "specCount": 2529,
   "okCount": 2528,
