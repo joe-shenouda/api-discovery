@@ -48,7 +48,7 @@ def main():
     check(index.count("<h1") == 1, "index.html has exactly one <h1>")
     for needle in [
         '<link rel="canonical" href="https://www.shenouda.nl/api-directory/">',
-        "API Discovery — Browse 2529 OpenAPIs",
+        "API Discovery: Browse 2529 OpenAPIs",
         "2,529 machine-readable OpenAPI specifications",
         "2.529", "2.217", "685", "38 categories",
         'id="search"', 'id="catGrid"', 'id="grid"', 'id="modal"', 'id="count"', 'id="sort"',
